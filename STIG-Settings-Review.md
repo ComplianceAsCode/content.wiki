@@ -1,5 +1,5 @@
 ## Guidance Does Not Meet this Requirement Due to Impracticality or Scope
-RHEL 7 cannot support this requirement without assistance from an external application, policy, or service. These requirements will be "not applicable."
+RHEL 7 cannot support these requirement without assistance from an external application, policy, or service. These requirements will be "not applicable."
 * 
 
 ## RHEL Meets this Requirement
@@ -8,4 +8,8 @@ The following requirements cannot be configured to be out of compliance. These s
 
 ## Implementation of the Requirement is Not Supported
 These requirements are permanent findings and cannot be fixed. An appropriate mitigation for the system must be implemented but this finding cannot be considered fixed.
+* 
+
+## Guidance is... questionable
+The following requirements are questionable/infeasible/may impact operational procedures (e.g. SSH timeout settings to low).
 * 
