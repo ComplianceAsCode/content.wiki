@@ -2,5 +2,5 @@ Placeholder. Project status on the RHEL7 STIG will be populated here.
 
 
 Quick Links:
-* [RHEL7 STIG Requirements](http://people.redhat.com/swells/RHEL7_STIG_REQUIREMENTS.xlsx)
+* [RHEL7 STIG Requirements (.xlsx)](http://people.redhat.com/swells/RHEL7_STIG_REQUIREMENTS.xlsx)
 * [SCAP Security Guide Mailing List](https://lists.fedorahosted.org/mailman/listinfo/scap-security-guide)
