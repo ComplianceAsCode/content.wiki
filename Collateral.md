@@ -14,7 +14,3 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * 12-JUNE-2013: Red Hat Summit, "Compliance Made Easy" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2013-06-12-Compliance-made-Easy-at-Summit.pdf)]
 
 * 16-OCT-2012: Mil-OSS, "SCAP Security Guide Overview" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2012-10-16-Mil-OSS-SCAP-Security-Guide.pdf)]
-
-
-### Instructional Material
-
