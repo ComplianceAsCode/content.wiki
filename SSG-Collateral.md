@@ -2,8 +2,8 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 
 ###  Videos (Tutorials, Trainings, Overviews)
 * Using SCAP Workbench [[YouTube](http://youtu.be/fsfr6ZNp9GQ)]
-* RHEL7 SCAP Installer Add-on [[YouTube](http://youtu.be/FMtASybl16k)
-* SCAP Integration with RHN Satellite [[YouTube](http://youtu.be/qGYWO2THPXM)
+* RHEL7 SCAP Installer Add-on [[YouTube](http://youtu.be/FMtASybl16k)]
+* SCAP Integration with RHN Satellite [[YouTube](http://youtu.be/qGYWO2THPXM)]
 
 ### Conference Presentations
 * 14-APR-2014: Red Hat Summit, "Applied SCAP" by Shawn Wells & Jeff Blank [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2014-04-17-SCAP-Summit-2.pdf)]
