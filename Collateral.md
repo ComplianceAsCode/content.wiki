@@ -1,10 +1,10 @@
 Public listing of presentations, whitepapers, and other collateral relating to SSG. Feel free to add links to your presentations!
 
-###  Videos (Tutorials, Trainings, Overviews)
+###  Audio/Video (Tutorials, Trainings, Overviews)
 * Using SCAP Workbench [[YouTube](http://youtu.be/fsfr6ZNp9GQ)]
 * RHEL7 SCAP Installer Add-on [[YouTube](http://youtu.be/FMtASybl16k)]
 * SCAP Integration with RHN Satellite [[YouTube](http://youtu.be/qGYWO2THPXM)]
-
+* D&G Show interviews Shawn Wells on SSG project [[stream](http://dgshow.org/2014/04/49-a-word-from-our-sponsor/#podPressPlayerSpace_1)] [[m4a](http://dgshow.org/podpress_trac/web/19383/1/david-and-gunnar-ep49.m4a)] [[ogg](http://dgshow.org/podpress_trac/web/19383/2/david-and-gunnar-ep49.ogg)]
 
 ### Conference Presentations
 * 14-APR-2014: Red Hat Summit, "Applied SCAP" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) & [Jeff Blank](https://github.com/jeffblank) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2014-04-17-SCAP-Summit-2.pdf)]
