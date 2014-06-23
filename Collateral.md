@@ -5,6 +5,7 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * RHEL7 SCAP Installer Add-on [[YouTube](http://youtu.be/FMtASybl16k)]
 * SCAP Integration with RHN Satellite [[YouTube](http://youtu.be/qGYWO2THPXM)]
 
+
 ### Conference Presentations
 * 14-APR-2014: Red Hat Summit, "Applied SCAP" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) & [Jeff Blank](https://github.com/jeffblank) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2014-04-17-SCAP-Summit-2.pdf)]
 
@@ -13,6 +14,7 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * 12-JUNE-2013: Red Hat Summit, "Compliance Made Easy" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2013-06-12-Compliance-made-Easy-at-Summit.pdf)]
 
 * 16-OCT-2012: Mil-OSS, "SCAP Security Guide Overview" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2012-10-16-Mil-OSS-SCAP-Security-Guide.pdf)]
+
 
 ### Instructional Material
 
