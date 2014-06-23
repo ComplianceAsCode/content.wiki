@@ -21,5 +21,6 @@ To keep things tidy, lets try MLA format:
 Last, First M. "Article Title [as a link]." _Newspaper Title_ Date Month Year Published: Page(s). Website Title. 
 
 * Hellekson, Gunnar. "[A Word from Our Sponsor](http://dgshow.org/2014/04/49-a-word-from-our-sponsor/)" _Dave & Gunnar Show_ 1 April 2014
+* [Kenyon, Henry](http://www.informationweek.com/author-bio.asp?author_id=868). "[Agencies Widen Open-Source Use](http://www.informationweek.com/agencies-widen-open-source-use--/d/d-id/899851)" _Information Week_ 15 November 2013
 * Kramer, Tim. "[Red Hat's OpenShift and SCAP - PaaS Security At Its Best](https://www.openshift.com/blogs/red-hats-openshift-and-scap-%E2%80%93-paas-security-at-its-best)" _OpenShift Dev Center Blog_ 25 September 2012
 * Scherf, Thorsten. "[OpenSCAP: Security Compliance with OpenSCAP](http://www.admin-magazine.com/Articles/Checking-Compliance-with-OpenSCAP)" _Admin Magazine_
