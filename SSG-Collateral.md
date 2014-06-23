@@ -1,10 +1,10 @@
 Public listing of presentations, whitepapers, and other collateral relating to SSG. Please feel free to add links to your presentations!
 
-# Videos (Tutorials, Trainings, Overviews)
+###  Videos (Tutorials, Trainings, Overviews)
 
 
-# Conference Presentations
+### Conference Presentations
 
 
-# Instructional Material
+### Instructional Material
 
