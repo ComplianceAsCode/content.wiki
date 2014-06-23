@@ -17,6 +17,7 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 
 ### Interesting Blogs & Articles
 To keep things tidy, lets try MLA format:
+
 Last, First M. "Article Title [as a link]." _Newspaper Title_ Date Month Year Published: Page(s). Website Title. 
 
 * Kramer, Tim. "[Red Hat's OpenShift and SCAP - PaaS Security At Its Best](https://www.openshift.com/blogs/red-hats-openshift-and-scap-%E2%80%93-paas-security-at-its-best)" _OpenShift Dev Center Blog_ 25 September 2012
