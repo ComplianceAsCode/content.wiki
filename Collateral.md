@@ -1,4 +1,4 @@
-Public listing of presentations, whitepapers, and other collateral relating to SSG. Please feel free to add links to your presentations!
+Public listing of presentations, whitepapers, and other collateral relating to SSG. Feel free to add links to your presentations!
 
 ###  Videos (Tutorials, Trainings, Overviews)
 * Using SCAP Workbench [[YouTube](http://youtu.be/fsfr6ZNp9GQ)]
