@@ -47,7 +47,7 @@ While the SCAP Security Guide project was initially started to author content fo
 * Working with Amazon, SSG open sourced the RHEL6 baseline for [CIA's C2S environment](http://www.informationweek.com/cloud/infrastructure-as-a-service/amazon-again-beats-ibm-for-cia-cloud-contract/d/d-id/1112211?). This profile was based off the Center for Internet Security's 
 Red Hat Enterprise Linux 6 Benchmark, v1.2.0, and while built for a U.S. Intelligence deployment, is applicable to all commercial entities who follow CIS v1.2.0. The code [can be found here](https://github.com/OpenSCAP/scap-security-guide/blob/master/RHEL/6/input/profiles/C2S.xml).
 
-* A number of other IC and DoD entities have developed customized XCCDF profiles based off of the SSG for their RHEL6 baselines and security compliance verification.
+* A number of other IC and DoD entities have developed customized XCCDF profiles based off of SSG for their RHEL6 baselines and security compliance verification.
 
 * A European airline utilizes SSG to verify security compliance of their in-seat entertainment systems.
 
