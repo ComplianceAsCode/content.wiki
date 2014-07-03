@@ -42,6 +42,8 @@ While the SCAP Security Guide project was initially started to author content fo
 
 * A few university students [have started receiving homework](http://content.hccfl.edu/pollock/AUnixSec/Proj-C-Harden.htm) to install & scan systems via SSG.
 
+* Red Hat is using SSG in its courseware for the [Red Hat Server Hardening (RH413)](http://www.redhat.com/training/courses/rh413/) class.
+
 * Through sponsorship from the U.S. Navy, SSG serves as the upstream of the [U.S. Government's implementation guide to JBoss EAP5](http://web.nvd.nist.gov/view/ncp/repository/checklistDetail?id=430).
 
 * Working with Amazon, SSG open sourced the RHEL6 baseline for [CIA's C2S environment](http://www.informationweek.com/cloud/infrastructure-as-a-service/amazon-again-beats-ibm-for-cia-cloud-contract/d/d-id/1112211?). This profile was based off the Center for Internet Security's 
