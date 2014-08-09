@@ -1,6 +1,6 @@
-Looking for a quick(ish) start guide? 
+Looking for a quick(ish) start guide? The steps below should get a developer started forking, rebasing, and submitting pull requests. Questions? EMail the [SSG Community Mailing List](https://lists.fedorahosted.org/mailman/listinfo/scap-security-guide).
 
-This document was blatantly plagerized from official GitHub help pages, blogs, and notes from SSG community members. Sources include:
+This document was blatantly plagiarized from official GitHub help pages, blogs, and notes from SSG community members. Sources include:
 - https://help.github.com/articles/fork-a-repo
 - https://help.github.com/articles/syncing-a-fork
 - https://help.github.com/articles/pushing-to-a-remote
@@ -21,7 +21,7 @@ origin	git@github.com:_**{your_username}**_/scap-security-guide.git (fetch)
 origin	git@github.com:_**{your_username}**_/scap-security-guide.git (push)
 ````
 
-To add SSG as your upstream repository:
+Now, add SSG as your upstream repository:
 
 `$ git remote add upstream https://github.com/OpenSCAP/scap-security-guide.git`
 
@@ -67,3 +67,50 @@ Fast-forward
 
 1 file changed, 3 insertions(+), 2 deletions(-)
 ````
+
+
+# Generating Pull Requests
+We're just cutting over to GitHub and there's sure to be kinks in the process. If the whole pull request process seems like utter nonsense, for now, continue to send your patches to the mailing list (along with comments on why the pull request process doesn't work for you).
+
+
+(1) Chances are you may be working many changes simultaneously. To independently track your changes, creating a 'working branch' is recommended.
+
+To create a working branch, run `git branch`:
+
+`$ git branch ticket123-Some_Fix`
+
+(2) Check out your new branch:
+
+`$ git checkout ticket123-Some_Fix
+Switched to branch 'ticket123-Some_Fix'`
+
+(3) Make your changes, then commit them locally:
+````
+$ echo "The SSG homepage is https://fedorahosted.org/scap-security-guide/" >> README 
+$ git commit README -m "Adding SSG URL to README file"
+[ticket123-Some_Fix be63693] Adding SSG URL to README file
+ 1 files changed, 2 insertions(+), 0 deletions(-)
+````
+
+(4) Push the changes to your fork of SSG on GitHub. Note that to push your newly created branch, you must specific the tagname, such as:
+
+````
+$ git push origin ticket123-Some_Fix
+
+Enter passphrase for key '/home/shawnw/.ssh/id_rsa': 
+Counting objects: 22671, done.
+Compressing objects: 100% (4463/4463), done.
+Writing objects: 100% (22671/22671), 6.42 MiB | 2.29 MiB/s, done.
+Total 22671 (delta 17042), reused 22663 (delta 17038)
+To git@github.com:shawndwells/scap-security-guide.git
+ * [new branch]      ticket123-Some_Fix -> ticket123-Some_Fix
+````
+
+(5) Login GitHub, and browse to your forks webpage. You'll notice a new "Compare and Pull Request" button:
+
+![](https://fedorahosted.org/scap-security-guide/raw-attachment/wiki/becomeadeveloper/ssg_github_merge1.png)
+
+You'll be brought to a screen where you can add details on your change. Enter a meaningful patch description and commit message. Other members of the community will use this information when determining whether or not to ack/merge your patch! The screen will appear similar to:
+![](https://fedorahosted.org/scap-security-guide/raw-attachment/wiki/becomeadeveloper/ssg_github_merge2.png)
+
+Once complete, click "Create pull request." Your code will be automatically be placed in the queue for review!
