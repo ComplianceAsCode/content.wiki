@@ -79,10 +79,12 @@ To create a working branch, run `git branch`:
 
 `$ git branch ticket123-Some_Fix`
 
+
 (2) Check out your new branch:
 
 `$ git checkout ticket123-Some_Fix
 Switched to branch 'ticket123-Some_Fix'`
+
 
 (3) Make your changes, then commit them locally:
 ````
@@ -91,7 +93,8 @@ $ git commit README -m "Adding SSG URL to README file"
 [ticket123-Some_Fix be63693] Adding SSG URL to README file
  1 files changed, 2 insertions(+), 0 deletions(-)
 ````
-
+ 
+ 
 (4) Push the changes to your fork of SSG on GitHub. Note that to push your newly created branch, you must specific the tagname, such as:
 
 ````
@@ -105,7 +108,8 @@ Total 22671 (delta 17042), reused 22663 (delta 17038)
 To git@github.com:shawndwells/scap-security-guide.git
  * [new branch]      ticket123-Some_Fix -> ticket123-Some_Fix
 ````
-
+ 
+ 
 (5) Login GitHub, and browse to your forks webpage. You'll notice a new "Compare and Pull Request" button:
 
 ![](https://fedorahosted.org/scap-security-guide/raw-attachment/wiki/becomeadeveloper/ssg_github_merge1.png)
