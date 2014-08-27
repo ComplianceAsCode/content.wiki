@@ -139,4 +139,10 @@ The following requirements are questionable/infeasible/may impact operational pr
 
 ## Non-requirement, but should be included
 The following contains a list of concepts/best practices that should be implemented in the STIG, though are not specifically addressed in the OS SRG requirements.
-* 
+* More DCONF settings need to be added for environments that rely heavily on GUI usage. It would be great to have guidance/requirements on some of the following DCONF settings: 
+ * /org/gnome/login-screen/disable-user-list
+ * /org/gnome/login-screen/disable-restart-buttons
+ * /org/gnome/login-screen/allowed-failures
+ * /org/gnome/desktop/screensaver/user-switch-enabled
+ * /org/gnome/desktop/lockdown/user-administration
+ * any /org/gnome/desktop/background/ changes
