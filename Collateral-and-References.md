@@ -30,6 +30,8 @@ Last, First M. "Article Title [as a link]." _Newspaper Title_ Date Month Year Pu
 
 * Scherf, Thorsten. "[OpenSCAP: Security Compliance with OpenSCAP](http://www.admin-magazine.com/Articles/Checking-Compliance-with-OpenSCAP)" _Admin Magazine_
 
+* Nunuz, Luis. "[Using XCCDF for Remediation: Best Current Practice](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2014/08/MITRE-SCAP-Remediation.pdf)" _MITRE_
+
 
 ### References
 While the SCAP Security Guide project was initially started to author content for the U.S. Military and Intelligence communities, usage has greatly expanded into healthcare, aviation, telecom, and several other industries. While not comprehensive, below is a listing of known uses:
