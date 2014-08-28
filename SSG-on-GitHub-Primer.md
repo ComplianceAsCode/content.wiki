@@ -29,13 +29,9 @@ Now, add SSG as your upstream repository:
 
 ````
 $ git remote -v
-
 origin	git@github.com:{your_username}/scap-security-guide.git (fetch)
-
 origin	git@github.com:{your_username}/scap-security-guide.git (push)
-
 upstream	https://github.com/OpenSCAP/scap-security-guide.git (fetch)
-
 upstream	https://github.com/OpenSCAP/scap-security-guide.git (push)
 ````
 
@@ -58,13 +54,9 @@ Occasionally it will be needed to rebase your local repository to keep it up-to-
 NOTE: If your local branch didn’t have any unique commits, Git will instead perform a “fast-forward”:
 ````
 $ get merge upstream/master
-
 Updating 34e91da..16c56ad
-
 Fast-forward
-
  README.md				|	5 +++—
-
 1 file changed, 3 insertions(+), 2 deletions(-)
 ````
 
@@ -81,10 +73,10 @@ To create a working branch, run `git branch`:
 
 
 (2) Check out your new branch:
-
-`$ git checkout ticket123-Some_Fix
-Switched to branch 'ticket123-Some_Fix'`
-
+````
+$ git checkout ticket123-Some_Fix
+Switched to branch 'ticket123-Some_Fix'
+````
 
 (3) Make your changes, then commit them locally:
 ````
