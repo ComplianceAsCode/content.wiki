@@ -43,7 +43,7 @@ Before submitting any pull request, please make sure to:
 OpenSCAP committers are responsible for reviewing all pull requests, providing feedback, and
 ultimately merging code into the `master` branch.
 
-Once you've opened a pull request, a committer will respond with an initial set of comments. If no one reviews or responds to your pull request, please email the OpenSCAP mailing list.
+Once you've opened a pull request, a committer will respond with an initial set of comments or merge your code. If no one reviews or responds to your pull request, please email the OpenSCAP mailing list.
 
 Once your pull request is merged, it will appear in the next release of the OpenSCAP Security Guide!
 
