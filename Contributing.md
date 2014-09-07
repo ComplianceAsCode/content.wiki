@@ -1,0 +1,54 @@
+# Ways to Contribute to OpenSCAP
+
+### Filing a bug
+
+**For bugs** be sure to search existing issues [bug fixes] first. Include steps to consistently reproduce the problem, actual vs. expected results, any output from your terminal, your OS version, and the version of scap-security-guide that the issue appears.
+
+[Read more guidelines for filing bugs...](https://github.com/OpenSCAP/scap-security-guide/wiki/Reporting-Issues)
+
+**For feature requests** please first check our [Enhancements](https://github.com/OpenSCAP/scap-security-guide/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) to see if it already exists.
+
+
+### Submitting a pull request
+
+**Before you start coding**, join the [OpenScap Security Guide mailing list](https://lists.fedorahosted.org/mailman/listinfo/scap-security-guide), introduce yourself, and what you would like to work on.
+
+To initiate a pull request, see [Contributing Code](#contributing-code) below.
+
+
+# Ways to Contribute
+
+There are many ways you can contribute to the OpenScap Security Guide project:
+
+* **Fix a bug** 
+* **Implement a new feature**
+* **[Write XCCDF content](https://github.com/OpenSCAP/scap-security-guide/wiki/Writing-XCCDF-Content)**
+* **[Write OVAL content](https://github.com/OpenSCAP/scap-security-guide/wiki/Writing-OVAL-Content)**
+* **Test OpenSCAP Security Guide content** and [report bugs](https://github.com/OpenSCAP/scap-security-guide/wiki/How-to-Report-an-Issue) you find. 
+* **Write unit tests** for OpenSCAP Security Guide.
+* **[Review pull requests](https://github.com/OpenSCAP/scap-security-guide/pulls)**, give feedback to the pull request authors, and merge approved pull requests.
+
+
+## Contributing Code
+
+Before submitting any pull request, please make sure to:
+
+1. Discuss any major changes or questions in the OpenSCAP mailing list.
+2. Test your changes or new [XCCDF](https://github.com/OpenSCAP/scap-security-guide/wiki/Testing-XCCDF-Content) or [OVAL](https://github.com/OpenSCAP/scap-security-guide/wiki/Testing-OVAL-Content) content.
+3. Follow the [Pull Request Guide](https://github.com/OpenSCAP/scap-security-guide/wiki/Pull-Request-Guide).
+
+ 
+## The Code Review Process
+
+OpenSCAP committers are responsible for reviewing all pull requests, providing feedback, and
+ultimately merging code into the `master` branch.
+
+Once you've opened a pull request, a committer will respond with an initial set of comments. If no one reviews or responds to your pull request, please email the OpenSCAP mailing list.
+
+Once your pull request is merged, it will appear in the next release of the OpenSCAP Security Guide!
+
+**Interested in becoming a committer?** See the [OpenSCAP Committer Guide](https://github.com/OpenSCAP/scap-security-guide/wiki/OpenSCAP-Committer-Guide)
+for details. Committers are expected to review pull requests and providing feedback and suggestions on the
+direction of the project.
+
+Even if you're not a committer, you're still welcome to give feedback on any pull request!
