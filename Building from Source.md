@@ -10,14 +10,17 @@
 
 3. Build the source code  
   * To build all the content:  
+  
     `$ cd scap-security-guide/`  
     `$ make`  
 
   * To build content for a specific distribution for example:  
+  
     `$ cd scap-security-guide/RHEL/6/`  
     `$ make`  
 
   When the content has completed the build process, the built content exists in the distribution's `output` directory. For example:  
+  
     `$ cd scap-security-guide/RHEL/6/output`
 
 4. Discover the following: 
