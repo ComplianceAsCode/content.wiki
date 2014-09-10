@@ -35,7 +35,7 @@ Before submitting any pull request, please make sure to:
 
 1. Discuss any major changes or questions in the OpenSCAP mailing list.
 2. Test your changes or new [XCCDF](https://github.com/OpenSCAP/scap-security-guide/wiki/Testing-XCCDF-Content) or [OVAL](https://github.com/OpenSCAP/scap-security-guide/wiki/Testing-OVAL-Content) content.
-3. Follow the [Pull Request Guide](https://github.com/OpenSCAP/scap-security-guide/wiki/Pull-Request-Guide).
+3. Follow the [Pull Request Guide](https://github.com/OpenSCAP/scap-security-guide/wiki/SSG-on-GitHub-Primer#generating-pull-requests).
 
  
 ## The Code Review Process
