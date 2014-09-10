@@ -8,10 +8,10 @@
 
  `$ git clone https://github.com/OpenSCAP/scap-security-guide.git`
 
-3. 'make' the SSG 
+3. Build the source code
 
- `$ cd scap-security-guide/RHEL/6
- $ make 
+ `$ cd scap-security-guide/RHEL/6  
+ $ make  
  $ cd output`
 
 4. Discover the following: 
