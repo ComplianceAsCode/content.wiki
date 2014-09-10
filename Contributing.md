@@ -6,7 +6,7 @@
 
 [Read more guidelines for filing bugs...](https://github.com/OpenSCAP/scap-security-guide/wiki/Reporting-Issues)
 
-**For feature requests** please first check our [Enhancements](https://github.com/OpenSCAP/scap-security-guide/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) to see if it already exists.
+**For feature requests** please first check our [Enhancements](https://github.com/OpenSCAP/scap-security-guide/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) to see if the feature request already exists. Otherwise, request a new feature.
 
 
 ### Submitting a pull request
@@ -24,7 +24,7 @@ There are many ways you can contribute to the OpenScap Security Guide project:
 * **Implement a new feature**
 * **[Write XCCDF content](https://github.com/OpenSCAP/scap-security-guide/wiki/Writing-XCCDF-Content)**
 * **[Write OVAL content](https://github.com/OpenSCAP/scap-security-guide/wiki/Writing-OVAL-Content)**
-* **Test OpenSCAP Security Guide content** and [report bugs](https://github.com/OpenSCAP/scap-security-guide/wiki/How-to-Report-an-Issue) you find. 
+* **Test OpenSCAP Security Guide content** and [report any bugs](https://github.com/OpenSCAP/scap-security-guide/wiki/How-to-Report-an-Issue) that you find. 
 * **Write unit tests** for OpenSCAP Security Guide.
 * **[Review pull requests](https://github.com/OpenSCAP/scap-security-guide/pulls)**, give feedback to the pull request authors, and merge approved pull requests.
 
