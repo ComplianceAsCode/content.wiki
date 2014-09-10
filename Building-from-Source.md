@@ -21,8 +21,8 @@
 
   When the content has completed the build process, the built content exists in the distribution's `output` directory. For example:  
   
-    `$ cd scap-security-guide/RHEL/6/output`
-
+    `$ cd scap-security-guide/RHEL/6/output`  
+  
 4. Discover the following: 
  * A pretty prose guide **in rhel6-guide.html** containing practical, actionable information for administrators 
  * A concise spreadsheet representation (potentially useful as the basis for an SRTM document) in **rhel6-table-nistrefs-server.html**
