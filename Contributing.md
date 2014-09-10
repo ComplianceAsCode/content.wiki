@@ -33,9 +33,12 @@ There are many ways you can contribute to the OpenScap Security Guide project:
 
 Before submitting any pull request, please make sure to:
 
-1. Discuss any major changes or questions in the OpenSCAP mailing list.
-2. Test your changes or new [XCCDF](https://github.com/OpenSCAP/scap-security-guide/wiki/Testing-XCCDF-Content) or [OVAL](https://github.com/OpenSCAP/scap-security-guide/wiki/Testing-OVAL-Content) content.
-3. Follow the [Pull Request Guide](https://github.com/OpenSCAP/scap-security-guide/wiki/SSG-on-GitHub-Primer#generating-pull-requests).
+1. [Create a fork](https://github.com/OpenSCAP/scap-security-guide/wiki/SSG-on-GitHub-Primer#forking-ssg) of the OpenSCAP Security Guide repository.
+2. Discuss any major changes or questions in the OpenSCAP mailing list.
+3. Test your changes of new [XCCDF](https://github.com/OpenSCAP/scap-security-guide/wiki/Testing-XCCDF-Content) or [OVAL](https://github.com/OpenSCAP/scap-security-guide/wiki/Testing-OVAL-Content) content.
+4. [Validate](https://github.com/OpenSCAP/scap-security-guide/wiki/Building-from-Source)  that the OVAL or XCCDF content is valid content.
+5. If needed, [rebase your local repository](https://github.com/OpenSCAP/scap-security-guide/wiki/SSG-on-GitHub-Primer#rebasing) to keep it up-to-date with the `master` and prevent any merge conflicts.
+6. Follow the [Pull Request Guide](https://github.com/OpenSCAP/scap-security-guide/wiki/SSG-on-GitHub-Primer#generating-pull-requests).
 
  
 ## The Code Review Process
