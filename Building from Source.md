@@ -23,7 +23,7 @@
   
     `$ cd scap-security-guide/RHEL/6/output`  
   
-4. Discover the following: 
+4. Discover the following:  
  * A pretty prose guide **in rhel6-guide.html** containing practical, actionable information for administrators 
  * A concise spreadsheet representation (potentially useful as the basis for an SRTM document) in **rhel6-table-nistrefs-server.html**
  * Files that can be ingested by SCAP-compatible scanning tools, to enable automated checking:  
