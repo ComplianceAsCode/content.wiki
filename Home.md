@@ -7,4 +7,5 @@ security automation and technical implementation needs.
 
 ## Getting Started
 * [Contributing](https://github.com/OpenSCAP/scap-security-guide/wiki/Contributing) to the OpenSCAP Security Guide Project
+* [Building from Source](https://github.com/OpenSCAP/scap-security-guide/wiki/Build-from-Source)
 * [View the Readme](https://github.com/OpenSCAP/scap-security-guide/blob/master/README.md)
