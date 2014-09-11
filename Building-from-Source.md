@@ -12,8 +12,17 @@
     `$ cd scap-security-guide/`  
     `$ make`  
 
-  * To build content for a specific distribution for example:  
+  * To build an RPM:
+
+    `$ cd scap-security-guide/`
+    `$ make rpm`
+
+  * To build content only for a specific distribution:  
   
+    `$ cd scap-security-guide/`
+    `$ make rhel6`
+
+    Or alternatively, content can be made within the sub-group (e.g. RHEL7, RHEL6):
     `$ cd scap-security-guide/RHEL/6/`  
     `$ make`  
 
