@@ -25,5 +25,6 @@
  * A pretty prose guide **in rhel6-guide.html** containing practical, actionable information for administrators 
  * A concise spreadsheet representation (potentially useful as the basis for an SRTM document) in **rhel6-table-nistrefs-server.html**
  * Files that can be ingested by SCAP-compatible scanning tools, to enable automated checking:  
-    * **rhel6-xccdf-scap-security-guide.xml**
-    * **rhel6-oval-scap-security-guide.xml**
+    * **ssg-rhel6-xccdf.xml**
+    * **ssg-rhel6-oval.xml**
+    * **ssg-rhel6-ds.xml**
