@@ -23,7 +23,8 @@
     `$ make rhel6`  
 
       Or alternatively, content can be made within the sub-group (e.g. RHEL7, RHEL6):
-    `$ cd scap-security-guide/RHEL/6/`  
+
+    `$ cd scap-security-guide/RHEL/6/`
     `$ make`  
 
   When the content has completed the build process, the built content exists in the distribution's `output` directory. For example:  
