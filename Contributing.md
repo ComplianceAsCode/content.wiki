@@ -11,14 +11,14 @@
 
 ### Submitting a pull request
 
-**Before you start coding**, join the [OpenScap Security Guide mailing list](https://lists.fedorahosted.org/mailman/listinfo/scap-security-guide), introduce yourself, and what you would like to work on.
+**Before you start coding**, join the [OpenSCAP Security Guide mailing list](https://lists.fedorahosted.org/mailman/listinfo/scap-security-guide), introduce yourself, and let us know what you would like to work on.
 
 To initiate a pull request, see [Contributing Code](#contributing-code) below.
 
 
 # Ways to Contribute
 
-There are many ways you can contribute to the OpenScap Security Guide project:
+There are many ways you can contribute to the OpenSCAP Security Guide project:
 
 * **Fix a bug** 
 * **Implement a new feature**
