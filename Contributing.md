@@ -1,4 +1,4 @@
-# Ways to Contribute to SSG
+# Contributing to SSG
 
 ### Submitting Feedback
 
