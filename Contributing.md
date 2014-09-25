@@ -1,4 +1,4 @@
-# Ways to Contribute to OpenSCAP
+# Ways to Contribute to SCAP Security Guide
 
 ### Submitting Feedback
 
