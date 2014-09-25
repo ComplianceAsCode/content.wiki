@@ -1,6 +1,6 @@
 # Ways to Contribute to OpenSCAP
 
-### Filing a bug
+### Submitting Feedback
 
 **For bugs** be sure to search existing issues [bug fixes] first. Include steps to consistently reproduce the problem, actual vs. expected results, any output from your terminal, your OS version, and the version of scap-security-guide that the issue appears.
 
@@ -11,21 +11,21 @@
 
 ### Submitting a pull request
 
-**Before you start coding**, join the [OpenSCAP Security Guide mailing list](https://lists.fedorahosted.org/mailman/listinfo/scap-security-guide), introduce yourself, and let us know what you would like to work on.
+**Before you start coding**, join the [SCAP Security Guide mailing list](https://lists.fedorahosted.org/mailman/listinfo/scap-security-guide), introduce yourself, and let us know what you would like to work on.
 
 To initiate a pull request, see [Contributing Code](#contributing-code) below.
 
 
 # Ways to Contribute
 
-There are many ways you can contribute to the OpenSCAP Security Guide project:
+There are many ways you can contribute to the SCAP Security Guide project:
 
 * **Fix a bug** 
 * **Implement a new feature**
 * **[Write XCCDF content](https://github.com/OpenSCAP/scap-security-guide/wiki/Writing-XCCDF-Content)**
 * **[Write OVAL content](https://github.com/OpenSCAP/scap-security-guide/wiki/Writing-OVAL-Content)**
 * **Test OpenSCAP Security Guide content** and [report any bugs](https://github.com/OpenSCAP/scap-security-guide/wiki/How-to-Report-an-Issue) that you find. 
-* **Write unit tests** for OpenSCAP Security Guide.
+* **Write unit tests** for SCAP Security Guide.
 * **[Review pull requests](https://github.com/OpenSCAP/scap-security-guide/pulls)**, give feedback to the pull request authors, and merge approved pull requests.
 
 
@@ -43,7 +43,7 @@ Before submitting any pull request, please make sure to:
  
 ## The Code Review Process
 
-OpenSCAP committers are responsible for reviewing all pull requests, providing feedback, and
+SSG project committers are responsible for reviewing all pull requests, providing feedback, and
 ultimately merging code into the `master` branch.
 
 Once you've opened a pull request, a committer will respond with an initial set of comments or merge your code. If no one reviews or responds to your pull request, please email the OpenSCAP mailing list.
