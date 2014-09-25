@@ -1,4 +1,4 @@
-# Ways to Contribute to SCAP Security Guide
+# Ways to Contribute to SSG
 
 ### Submitting Feedback
 
