@@ -19,11 +19,11 @@ There are many ways you can contribute to the SCAP Security Guide project:
 
 Be sure to search existing issues [bug fixes] first. Include steps to consistently reproduce the problem, actual vs. expected results, any output from your terminal, your OS version, and the version of scap-security-guide in which the issue appears.
 
-[Read more guidelines for filing bugs here.](https://github.com/OpenSCAP/scap-security-guide/wiki/Reporting-Issues)
+[Read more guidelines for filing bug reports here.](https://github.com/OpenSCAP/scap-security-guide/wiki/Reporting-Issues)
 
 **Feature Requests** 
 
-Please first check our [Enhancements](https://github.com/OpenSCAP/scap-security-guide/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) to see if the feature request already exists. Otherwise, request a new feature.
+Please first check our [Enhancements](https://github.com/OpenSCAP/scap-security-guide/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) to see if the feature request already exists. If not, request a new feature.
 
 
 ### Submitting a pull request
