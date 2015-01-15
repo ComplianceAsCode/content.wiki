@@ -24,6 +24,10 @@ Enhancements:
   * [RHEL/6, RHEL/7, Fedora] No netrc files OVAL check
   * [RHEL/6, RHEL/7, Fedora] securetty OVAL check
   * [RHEL/6, RHEL/7, Fedora] Ensure that Root's Path Does Not Include World or Group-Writable Directories
+  * Port single_user_auth to RHEL/7 & Fedora
+  * Add dconf login banner OVAL checks for RHEL/7 & Fedora
+  * [RHEL/7, Fedora] Update password quality checks to use libpwquality
+  
 
 * New remediations:
   * [RHEL/6] Uninstall net-snmp Package, Uninstall httpd Package, Uninstall dovecot Package
@@ -34,14 +38,26 @@ Enhancements:
   * [RHEL/6] Enable Screen Lock Activation After Idle Period, Implement Blank Screensaver
   * [RHEL/6] gconf rule's remediations
   * [RHEL/6] Enable GUI Warning Banner, Set GUI Warning Banner Text, Disable the User List
+  * [RHEL/6] New remediations for audit rules (chmod, fchmod, fchmodat, chown, fchown, lchown, fchownat, setxattr, lsetxattr, fsetxattr, removexattr, lremovexattr, fremovexattr, adjtimex, settimeofday, stime system calls)
+  * [RHEL/6, RHEL/7] New remediation for 'Ensure Red Hat GPG key installed'
+  * [RHEL/6] New remediation for Record Events that Modify User/Group Information
+  * [RHEL/6] New remediation for Record Events that Modify the System's Mandatory Access Controls
+  * [RHEL/6] New remediation for Ensure audit Collects System Administrator Actions
+  * [RHEL/6] New remediation for Disable IPv6 Networking Support Automatic Loading
+  * [RHEL/6] New remediation for Disable Support for RPC IPv6
+  * [RHEL/6] New remediation for Ensure audit Collects Information on Kernel Module Loading and Unloading
 
 Bugfixes:
-* OVAL fixes:
-  * Ensure all SGID Executables Are Authorized
+* [RHEL/7] Update system permissions (ext4 to xfs)
+* [RHEL/7] Change Openswan to Libreswan
 * [RHEL/6, RHEL/7] Update audit-syscall-check-macro
-* remediation script fixes:
-  * Limit Password Reuse
-  * Set Deny for Failed Password Attempts
- 
 * [RHEL/7] manual page update
 * [RHEL/7, Fedora] Specify exact profile names when generating HTML guides
+* [RHEL/6] Fix OOM killer termination of oscap probe_file process
+* OVAL fixes:
+  * [RHEL/6, RHEL/7, Fedora] Ensure all SGID Executables Are Authorized
+
+* Remediation script fixes:
+  * [RHEL/6, RHEL/7] Limit Password Reuse
+  * [RHEL/6] Modify services & chkconfig remediation scripts to use full paths
+  * [RHEL/6, RHEL/7] Set Deny for Failed Password Attempts
