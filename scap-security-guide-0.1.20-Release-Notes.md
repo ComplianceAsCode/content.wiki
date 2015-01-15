@@ -1,6 +1,10 @@
 SCAP Security Guide version 0.1.20 Release Notes:
 --------------------------------------------------
 
+Tarballs:
+  * [GitHub archive:](https://github.com/OpenSCAP/scap-security-guide/archive/v0.1.20.tar.gz)
+  * [SSG Repos archive:](http://repos.ssgproject.org/sources/scap-security-guide-0.1.20.tar.gz)
+
 Release highlights:
 * Assemble remediation scripts for USGCB profile for Red Hat Enterprise Linux 6 Server
 * Add USGCB profile kickstart support for Red Hat Enterprise Linux 6 Server
