@@ -6,4 +6,6 @@
 
 * <b> Future releases </b>
 
+  [Proposed features for SCAP Security Guide 0.1.21](https://github.com/OpenSCAP/scap-security-guide/wiki/SCAP-Security-Guide-0.1.21-Proposed-Features)
+
   
