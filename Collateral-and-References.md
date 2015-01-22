@@ -7,7 +7,9 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 
 
 ### Conference Presentations
-* 03-NOV-2014: OpenAlt, "SCAP: Otevřený standard pro bezpečnostní audit" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](http://www.openalt.cz/data/Simon_Lukasik-SCAP.pdf)]
+* 21-JAN-2015: Tel Aviv, "OpenSCAP Ecosystem" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](https://isimluk.fedorapeople.org/slides/scap-in-tlv.pdf)]
+
+* 03-NOV-2014: OpenAlt, "SCAP: Otevřený standard pro bezpečnostní audit" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](https://isimluk.fedorapeople.org/slides/Simon_Lukasik-SCAP.pdf)]
 
 * 14-APR-2014: Red Hat Summit, "Applied SCAP" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) & [Jeff Blank](https://github.com/jeffblank) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2014-04-17-SCAP-Summit-2.pdf)]
 
