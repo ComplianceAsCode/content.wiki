@@ -7,6 +7,8 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 
 
 ### Conference Presentations
+* 07-FEB-2015: DevConf.cz, "Compliance Center & project SCAPtimony" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](https://isimluk.fedorapeople.org/slides/2015devconf-compliance_center.pdf)]
+
 * 21-JAN-2015: Tel Aviv, "OpenSCAP Ecosystem" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](https://isimluk.fedorapeople.org/slides/scap-in-tlv.pdf)]
 
 * 03-NOV-2014: OpenAlt, "SCAP: Otevřený standard pro bezpečnostní audit" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](https://isimluk.fedorapeople.org/slides/Simon_Lukasik-SCAP.pdf)]
