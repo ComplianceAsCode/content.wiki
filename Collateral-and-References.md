@@ -30,6 +30,8 @@ Last, First M. "Article Title [as a link]." _Newspaper Title_ Date Month Year Pu
 
 * [Kenyon, Henry](http://www.informationweek.com/author-bio.asp?author_id=868). "[Agencies Widen Open-Source Use](http://www.informationweek.com/agencies-widen-open-source-use--/d/d-id/899851)" _Information Week_ 15 November 2013
 
+* [Preisler, Martin](http://martin.preisler.me). "[XCCDF Tailoring](http://martin.preisler.me/2013/11/xccdf-tailoring/)" 5 November 2013
+
 * [Kramer, Tim](https://www.openshift.com/author/tim-kramer). "[Red Hat's OpenShift and SCAP - PaaS Security At Its Best](https://www.openshift.com/blogs/red-hats-openshift-and-scap-%E2%80%93-paas-security-at-its-best)" _[OpenShift Dev Center](https://www.openshift.com/blogs)_ 25 September 2012
 
 * [Hellekson, Gunnar](http://atechnologyjobisnoexcuse.com/). "[SCAP: computer security for the rest of us](http://opensource.com/government/10/9/scap-computer-security-rest-us)" _opensource.com_ 21 September 2010
