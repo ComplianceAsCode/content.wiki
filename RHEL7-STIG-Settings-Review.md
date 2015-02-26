@@ -146,4 +146,5 @@ The following contains a list of concepts/best practices that should be implemen
  * /org/gnome/desktop/screensaver/user-switch-enabled
  * /org/gnome/desktop/lockdown/user-administration
  * any /org/gnome/desktop/background/ changes
- * Classification Banners
+
+* Classification Banners
