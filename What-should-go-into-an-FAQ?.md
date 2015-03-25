@@ -13,3 +13,5 @@
 - Is there SCAP content for PCI, HIPPA, and others?  (Glad you asked, patches welcome.)
 
 - How can I get involved?  Is it ok for a government employee to contribute?
+
+- How do I install a STIG system with using only native tooling?
