@@ -15,3 +15,12 @@
 - How can I get involved?  Is it ok for a government employee to contribute?
 
 - How do I install a STIG system with using only native tooling?
+
+- Why are the Vulnerability IDs different for the issue across different STIGs?
+ - Blame DISA
+
+- Where are the STIGs located?
+ - iase.disa.mil
+
+- Is there a tool that correlates STIG Vuln IDs to CCE numbers, Nessus plugins, or XYZ?
+ - Dunno.
