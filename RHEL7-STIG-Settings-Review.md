@@ -132,7 +132,7 @@ These requirements are permanent findings and cannot be fixed. An appropriate mi
 ***
 
 ## Guidance is... questionable
-The following requirements are questionable/infeasible/may impact operational procedures (e.g. SSH timeout settings to low).
+The following requirements are questionable/infeasible/may impact operational procedures (e.g. SSH timeout settings too low).
 * 
 
 ***
