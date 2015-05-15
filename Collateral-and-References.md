@@ -7,6 +7,8 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 
 
 ### Conference Presentations
+* 12-May-2015: PuppetCamp DC, "Distributed OpenSCAP Compliance Validation with MCollective" by [Trevor Vaughan](https://github.com/trevor-vaughan) [[PDF](https://github.com/onyxpoint/presentation-puppetcamp2015-mco-oscap/blob/master/Distributed%20OpenSCAP%20Compliance%20Validation%20with%20MCollective.pdf)]
+
 * 07-FEB-2015: DevConf.cz, "Compliance Center & project SCAPtimony" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](https://isimluk.fedorapeople.org/slides/2015devconf-compliance_center.pdf)]
 
 * 21-JAN-2015: Tel Aviv, "OpenSCAP Ecosystem" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](https://isimluk.fedorapeople.org/slides/scap-in-tlv.pdf)]
