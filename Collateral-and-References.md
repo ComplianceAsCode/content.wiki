@@ -4,6 +4,7 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * Using SCAP Workbench [[YouTube](http://youtu.be/fsfr6ZNp9GQ)]
 * RHEL7 SCAP Installer Add-on [[YouTube](http://youtu.be/FMtASybl16k)]
 * SCAP Integration with RHN Satellite [[YouTube](http://youtu.be/qGYWO2THPXM)]
+* Red Hat Satellite 6.1 Feature Overview: OpenSCAP [[OGV](http://people.redhat.com/~rjerrido/OpenSCAP_Combined.ogv)]
 
 
 ### Conference Presentations
