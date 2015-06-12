@@ -59,3 +59,5 @@ for details. Committers are expected to review pull requests and providing feedb
 direction of the project.
 
 Even if you're not a committer, you're still welcome to give feedback on any pull request!
+
+## [Current Contributors](https://github.com/OpenSCAP/scap-security-guide/wiki/Contributors)
