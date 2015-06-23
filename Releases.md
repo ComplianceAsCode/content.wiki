@@ -1,11 +1,13 @@
   Please see the links below for more detailed information about current and past releases of SCAP Security Guide:
 
-* <b> Current release </b>
+* <b> Release Notes for former releases </b>
 
-  [SCAP Security Guide 0.1.20](https://github.com/OpenSCAP/scap-security-guide/wiki/scap-security-guide-0.1.20-Release-Notes)
+  [SCAP Security Guide 0.1.20](https://github.com/OpenSCAP/scap-security-guide/wiki/SCAP-Security-Guide-0.1.20-Release-Notes)
+  [SCAP Security Guide 0.1.21]()
+  [SCAP Security Guide 0.1.22]()
 
-* <b> Future releases </b>
+* <b> Current stable release </b>
 
-  [Proposed features for SCAP Security Guide 0.1.21](https://github.com/OpenSCAP/scap-security-guide/wiki/SCAP-Security-Guide-0.1.21-Proposed-Features)
+  [SCAP Security Guide 0.1.23](https://github.com/OpenSCAP/scap-security-guide/wiki/SCAP-Security-Guide-0.1.23-Release-Notes)
 
   
