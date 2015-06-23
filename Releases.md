@@ -8,6 +8,6 @@
 
 * <b> Current stable release </b>
 
-  * [SCAP Security Guide 0.1.23](https://github.com/OpenSCAP/scap-security-guide/wiki/SCAP-Security-Guide-0.1.23-Release-Notes)
+  * [SCAP Security Guide 0.1.23](https://github.com/OpenSCAP/scap-security-guide/releases/tag/v0.1.23)
 
   
