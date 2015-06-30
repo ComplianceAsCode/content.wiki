@@ -10,6 +10,8 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 ### Conference Presentations
 * 25-JUNE-2015: Red Hat Summit, "Security compliance automation with Red Hat Satellite" by [Matt Micene](http://blogs.dlt.com/author/matt-micene/) [[YouTube](https://www.youtube.com/watch?v=XI1QcQL4qQ8)]
 
+* 25-JUNE-2015: Red Hat Summit, "Security Compliance Made Easy(er): Entering the SCAP Renaissance" by [Shawn Wells](https://www.linkedin.com/in/shawndwells)[Jeff Blank](https://github.com/jeffblank)[Sarah Storms]()[Josh Koontz](https://www.linkedin.com/pub/joshua-koontz/80/3b/820) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2015/06/2015-06-25-Summit-Security-Compliance-Made-Easier.pdf)]
+
 * 12-MAY-2015: PuppetCamp DC, "Distributed OpenSCAP Compliance Validation with MCollective" by [Trevor Vaughan](https://github.com/trevor-vaughan) [[PDF](https://github.com/onyxpoint/presentation-puppetcamp2015-mco-oscap/blob/master/Distributed%20OpenSCAP%20Compliance%20Validation%20with%20MCollective.pdf)]
 
 * 07-FEB-2015: DevConf.cz, "Compliance Center & project SCAPtimony" by [Šimon Lukašík](http://isimluk.livejournal.com/) [[PDF](https://isimluk.fedorapeople.org/slides/2015devconf-compliance_center.pdf)]
