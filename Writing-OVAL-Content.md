@@ -32,7 +32,7 @@ cp templates/template_package_removed ./package_ntpdate_removed.xml
 ## Customizing the SSG Source OVAL XML File
 TBD
 
-## Testing a SSG Source OVAL XML File During Writing
+## Testing a SSG Source OVAL XML File While Coding
 Most developers these days author code interactively. The Python script, `testcheck.py`, provides all the necessary transformations to test an OVAL definition in isolation during authorship. (`testcheck.py` is conveniently located in all `software_name/version/input/checks/` directories.)
 
 `testcheck.py` will build the final OVAL XML definition file, place it somewhere under a `/tmp/$$` directory, and use OpenSCAP to evaluate the system against the definition.
@@ -42,9 +42,9 @@ If the OVAL definition requires some OVAL variable (e.g. if there's <external_va
 **Example (Linux)**
 ```bash
 ./testcheck.py package_ntpdate_removed.xml
-
-# Example where OVAL requires a variable
+```
+**Example with OVAL variable (Linux)**
+```bash
 export var_password_pam_dcredit=3
 ./testcheck.py accounts_password_pam_dcredit.xml
 ```
-
