@@ -7,3 +7,5 @@ Understanding the following conventions will make it easier to navigate the SCAP
 * **SSG source OVAL XML files** are transformed into **OVAL XML files** during the SSG build process. 
 * **SSG source OVAL XML files** applicable to a single version of software is located in the software's `input/checks` directory. 
 * **SSG source OVAL XML files** applicable to a multiple versions of software is located in the `shared/oval` directory. 
+
+(More to come soon)
