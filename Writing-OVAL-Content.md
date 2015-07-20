@@ -1,5 +1,5 @@
 ## SCAP-Security-Guide Authoring Conventions
-Understanding the following conventions will make it easier for you to navigate the SCAP-Security-Guide repository and author SCAP content. 
+Understanding the following conventions will make it easier to navigate the SCAP-Security-Guide repository and author SCAP content. 
 
 * All OVAL definitions are written as "SSG source OVAL XML files" using in a shorthand syntax. This shorthand syntax is unique to SSG.
 * Each SSG source OVAL XML file defines exactly one vulnerability assessment definition.
