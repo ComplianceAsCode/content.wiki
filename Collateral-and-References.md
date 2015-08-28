@@ -6,8 +6,9 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * SCAP Integration with RHN Satellite [[YouTube](http://youtu.be/qGYWO2THPXM)]
 * Red Hat Satellite 6.1 Feature Overview: OpenSCAP [[YouTube](https://www.youtube.com/watch?v=p4uNlzYld-Y)]
 
-
 ### Conference Presentations
+* 25-JUNE-2015: Red Hat Summit, "Security compliance made easy with OpenSCAP" by [Robin Price](https://people.redhat.com/rprice/) and [Shawn Wells](https://www.linkedin.com/in/shawndwells) [[LAB](https://people.redhat.com/rprice/summit2015/openscap.pdf)] [[PRESENTATION](https://people.redhat.com/rprice/summit2015/prs2015.pdf)]
+
 * 25-JUNE-2015: Red Hat Summit, "Security compliance automation with Red Hat Satellite" by [Matt Micene](http://blogs.dlt.com/author/matt-micene/) [[YouTube](https://www.youtube.com/watch?v=XI1QcQL4qQ8)]
 
 * 25-JUNE-2015: Red Hat Summit, "Security Compliance Made Easy(er): Entering the SCAP Renaissance" by [Shawn Wells](https://www.linkedin.com/in/shawndwells), [Jeff Blank](https://github.com/jeffblank), Sarah Storms, [Josh Koontz](https://www.linkedin.com/pub/joshua-koontz/80/3b/820) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2015/06/2015-06-25-Summit-Security-Compliance-Made-Easier.pdf)]
