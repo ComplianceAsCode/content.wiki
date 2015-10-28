@@ -17,7 +17,7 @@ There are many ways you can contribute to the SCAP Security Guide project:
 
 **Bugs** 
 
-Be sure to search existing issues [bug fixes] first. Include steps to consistently reproduce the problem, actual vs. expected results, any output from your terminal, your OS version, and the version of scap-security-guide in which the issue appears.
+Be sure to search existing issues [bug fixes] first. Include steps to consistently reproduce the problem, actual vs. expected results, any output from your terminal, your OS version, and the version of scap-security-guide package in which the issue appears.
 
 [Read more guidelines for filing bug reports here.](https://github.com/OpenSCAP/scap-security-guide/wiki/Reporting-Issues)
 
