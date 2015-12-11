@@ -5,11 +5,11 @@ Understanding the following conventions will make it easier to navigate the SCAP
 * Each **SSG source OVAL XML file** defines one vulnerability assessment definition. (A definition of one vulnerability can test multiple criteria.)
 * Each **SSG source OVAL XML file** is named for the vulnerability assessed, separating words with underscores (example: `accounts_password_pam_dcredit.xml`). The filename is identical the value of `definition` tag's `id` attribute.
 * **SSG source OVAL XML files** are transformed into **OVAL XML files** during the SSG build process. 
-* **SSG source OVAL XML files** applicable to a single version of software is located in the software's `input/checks` directory. 
+* **SSG source OVAL XML files** applicable to a single version of software is located in the software's `input/oval` directory. 
 * **SSG source OVAL XML files** applicable to a multiple versions of software is located in the `shared/oval` directory. 
 
 ## Creating the Stub SSG Source OVAL XML File
-1. Navigate to the `input/checks/` directory for the software package for which the OVAL definition will be authored. 
+1. Navigate to the `input/oval/` directory for the software package for which the OVAL definition will be authored. 
 1. Choose the most appropriate stub template in `templates/` directory.
 1. Decide the name/id of the definition following the suggested `id` convention in the template's `definition` tag.
 1. Copy the stub template file to a new SSG source OVAL XML file with the decided assessment name.
@@ -19,7 +19,7 @@ Understanding the following conventions will make it easier to navigate the SCAP
 **Example (Linux)**
 ```bash
 # Navigate to the SSG source OVAL directory
-cd RHEL/7/input/checks/
+cd RHEL/7/input/oval/
 # Choose templates/template_package_removed as most appropriate template
 # Decide the name of OVAL definition will be "package_ntpdate_removed"
 # Copy the stub template file to 
@@ -33,7 +33,7 @@ cp templates/template_package_removed ./package_ntpdate_removed.xml
 TBD
 
 ## Testing a SSG Source OVAL XML File While Coding
-Most developers these days author code interactively. The Python script, `testcheck.py`, provides all the necessary transformations to test an OVAL definition in isolation during authorship. (`testcheck.py` is conveniently located in all `software_name/version/input/checks/` directories.)
+Most developers these days author code interactively. The Python script, `testcheck.py`, provides all the necessary transformations to test an OVAL definition in isolation during authorship. (`testcheck.py` is conveniently located in all `software_name/version/input/oval/` directories.)
 
 `testcheck.py` will build the final OVAL XML definition file, place it somewhere under a `/tmp/$$` directory, and use OpenSCAP to evaluate the system against the definition.
 
