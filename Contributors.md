@@ -1,5 +1,4 @@
-The following people have contributed to the OpenSCAP SCAP-Security Guide project
-(listed in alphabetical order within category):
+The following people have contributed to the OpenSCAP SCAP-Security Guide project:
 
 Developers:
 * Gabe Alford
@@ -39,6 +38,11 @@ Developers:
 * Paul Tittle
 * Jeb Trayer
 * Shawn Wells
+* Jan Černý
+* Zbyněk Moravec
+* Michal Šrubař
+* Jean-Baptiste Donnette
+* Philippe Thierry
 
 Testing:
 
