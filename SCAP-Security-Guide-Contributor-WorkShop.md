@@ -7,7 +7,9 @@
  01.  [About](#about)                                             
  02.  [Past sessions](#past)
  03.  [Upcoming / future sessions](#future)
- 04.  [Frequently Asked Questions](#faq)
+ 04.  [Disclaimer](#disclaimer)
+ 05.  [Topics covered](#topics)
+ 06.  [Frequently Asked Questions](#faq)
 
 <h4><a name="about" /> About:</h4>
 
@@ -27,5 +29,34 @@ information / guidance, where to start. The sessions have the form of a webinar 
     <tr> <th> Date: </th> <th> Presentation </th> <th> Recordings </th> </tr>
     <tr> <td> Monday, January the 11-th 2016 </td> <td> PDF to come </td> <td> <b> Recordings to come </b> </td> </tr>
   </table>
+
+<h4><a name="disclaimer" /> Disclaimer:</h4>
+
+The plan is to <b>have the sessions recorded.</b> By subscribing to some of the upcoming events you <b>accept this fact.</b> 
+
+<h4><a name="topics" /> Preview of topics covered:</h4>
+ * Introductory Notes:
+  * Purpose of SCAP Security Guide project
+  * SCAP protocol standards
+ * Source code / Repository Notes:
+  * Where to obtain the source code
+   * Developer workflow
+   * Pull request reviewer workflow
+  * Repository structure
+  * Currently supported SSG products
+ * SSG "shorthand" format
+ * Contributing new rule
+  * Contributing XCCDF part
+  * Contributing OVAL part
+  * Contributing remediation part
+ * Advanced topics:
+  * Using SSG ```templates``` to contribute new OVAL checks
+  * Purpose of different locations of various OVAL checks
+ * Selected use cases:
+   * How to contribute new rule from scratch
+   * How to contribute new rule from ```templates```
+   * How to port existing rules, profiles, benchmarks across different products
+   
+<b>In the case you did not find the desired topics in the above list, propose it for inclusion. </b>
 
 <h4><a name="faq" /> Frequently Asked Questions:</h4>
