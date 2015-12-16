@@ -26,8 +26,12 @@ information / guidance, where to start. The sessions have the form of a webinar 
 <h4><a name="future" /> Upcoming / future sessions:</h4>
 
   <table align="right">
-    <tr> <th> Date: </th> <th> Presentation </th> <th> Recordings </th> </tr>
-    <tr> <td> Monday, January the 11-th 2016 </td> <td> PDF to come </td> <td> <b> Recordings to come </b> </td> </tr>
+    <tr> <th> Date: </th> <th> Time: </th> <th> Presentation </th> <th> Recordings </th> </tr>
+    <tr> 
+      <td> Monday, January the 11-th 2016 </td>
+      <td> 9:00am - 11:00am [Eastern Standard Time](http://www.timeanddate.com/time/zones/est) </td>
+      <td> PDF to come </td>
+      <td> <b> Recordings to come </b> </td> </tr>
   </table>
 
 <h4><a name="disclaimer" /> Disclaimer:</h4>
@@ -57,6 +61,60 @@ The plan is to <b>have the sessions recorded.</b> By subscribing to some of the 
    * How to contribute new rule from ```templates```
    * How to port existing rules, profiles, benchmarks across different products
    
-<b>In the case you did not find the desired topics in the above list, propose it for inclusion. </b>
+ <b>In the case you did not find the desired topics in the above list, propose it for inclusion. </b>
 
 <h4><a name="faq" /> Frequently Asked Questions:</h4>
+
+**Q:** _Is the workshop agenda always the same?_
+
+**A:** No. The covered agenda is a combination of topics intended to be covered by session holders and topics requested previously by attendees to be covered.
+
+--
+
+**Q:** _How do I propose topic to be covered?_
+
+**A:** Send an email to scap-security-guide mailing list.
+
+--
+
+**Q:** _How do I subscribe to receive the official event invitation?_
+
+**A:** Send an email with the subject [SSG_CWS Date_Of_The_Upcoming_Event: Subscribe] to the scap-security-guide mailing list. <b>Example:</b> [SSG_CWS 2016-01-11: Subscribe]
+
+--
+
+**Q:** _What technology is used to provide the webinar?_
+
+**A:** BlueJeans
+
+--
+
+**Q:** _What software do I need to be able to access the webinar?_
+
+**A:** A web browser able to connect to BlueJeans session is sufficient.
+
+--
+
+**Q:** _Is it possible to check ahead if my connection will work?_
+
+**A:** Yes. [Try this instance](https://bluejeans.com/111/)
+
+--
+
+**Q:** _I am experiencing issues trying to connect to the webinar instance. What should I do?_
+
+**A:** Try a different browser, different browser version etc.
+
+--
+
+**Q:** _How much time should I reserve for one session?_
+
+**A:** Approx. 2 hours
+
+--
+
+**Q:** _Which timezone are these webinars hold in?_
+
+**A:** [Eastern Standard Time](http://www.timeanddate.com/time/zones/est)
+
+--
