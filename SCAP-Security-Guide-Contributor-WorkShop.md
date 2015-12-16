@@ -19,19 +19,32 @@ information / guidance, where to start. The sessions have the form of a webinar 
 <h4><a name="past" /> Past sessions:</h4>
 
   <table>
-    <tr> <th> Date: </th> <th> Presentation </th> <th> Recordings </th> </tr>
-    <tr> <td> Tuesday, November the 24-th 2015 </td> <td> Download PDF </td> <td> <b> Not recorded </b> </td> </tr>
+    <tr> <th> Date: </th> <th> Presentation </th> <th> Recordings </th> <th> Code examples: </th> </tr>
+    <tr> 
+      <td> Tuesday, November the 24-th 2015 </td>
+      <td> Download PDF </td>
+      <td> <b> Not recorded </b> </td>
+      <td> GitHub branch </td>
+    </tr>
   </table>
 
 <h4><a name="future" /> Upcoming / future sessions:</h4>
 
   <table align="right">
-    <tr> <th> Date: </th> <th> Time: </th> <th> Presentation </th> <th> Recordings </th> </tr>
+    <tr> 
+      <th> Date: </th>
+      <th> Time: </th>
+      <th> Presentation </th>
+      <th> Recordings </th>
+      <th> Code examples: </th>
+    </tr>
     <tr> 
       <td> Monday, January the 11-th 2016 </td>
-      <td> 9:00am - 11:00am [Eastern Standard Time](http://www.timeanddate.com/time/zones/est) </td>
-      <td> PDF to come </td>
-      <td> <b> Recordings to come </b> </td> </tr>
+      <td> 9:00am - 11:00am [ET](http://www.timeanddate.com/time/zones/est) </td>
+      <td> To come </td>
+      <td> <b> Recordings to come </b> </td>
+      <td> To come </td>
+    </tr>
   </table>
 
 <h4><a name="disclaimer" /> Disclaimer:</h4>
@@ -116,5 +129,17 @@ The plan is to <b>have the sessions recorded.</b> By subscribing to some of the 
 **Q:** _Which timezone are these webinars hold in?_
 
 **A:** [Eastern Standard Time](http://www.timeanddate.com/time/zones/est)
+
+--
+
+**Q:** _Are the provided examples reachable for later testing / inspection?_
+
+**A:** Yes. See the ```Code Examples:``` column for each session
+
+--
+
+**Q:** _How do I provide feedback, comments, suggestions?_
+
+**A:** Send an email to scap-security-guide mailing list preferably specifying ```[SSG_CWS]``` field in the <b>Subject:</b>
 
 --
