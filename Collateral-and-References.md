@@ -34,6 +34,8 @@ To keep things tidy, lets try MLA(ish) format:
 
 Last, First M. "Article Title [as a link]." _Newspaper Title_ Date Month Year Published: Page(s). Website Title. 
 
+* [Egts, Dave](https://twitter.com/davidegts). "[Why Agencies Must Take A 'Security First' Approach in 2016](http://www.nextgov.com/technology-news/tech-insider/2016/01/why-agencies-must-take-security-first-approach-2016/125408/)" _[NextGov](http://www.nextgov.com/)_ 26 Jan 2016
+
 * [Hellekson, Gunnar](http://atechnologyjobisnoexcuse.com/). "[A Word from Our Sponsor](http://dgshow.org/2014/04/49-a-word-from-our-sponsor/)" _[Dave & Gunnar Show](http://dgshow.org/)_ 1 April 2014
 
 * [Kenyon, Henry](http://www.informationweek.com/author-bio.asp?author_id=868). "[Agencies Widen Open-Source Use](http://www.informationweek.com/agencies-widen-open-source-use--/d/d-id/899851)" _Information Week_ 15 November 2013
