@@ -7,6 +7,12 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * Red Hat Satellite 6.1 Feature Overview: OpenSCAP [[YouTube](https://www.youtube.com/watch?v=p4uNlzYld-Y)]
 
 ### Conference Presentations
+* 17-FEB-2016: Red Hat Secure Foundations 2016, "Security Compliance with OpenSCAP" by [Martin Preisler](https://martin.preisler.me/) [[PDF](https://martin.preisler.me/wp-content/uploads/2016/02/RedHat-Secure-Foundations-part2-Security-Compliance-with-OpenSCAP.pdf)]
+
+* 07-FEB-2016: DevConf 2016, "Security for the Cloud with SCAP" by [Martin Preisler](https://martin.preisler.me/) and [Jan Lieskovsky](https://github.com/iankko) [[PDF](https://martin.preisler.me/wp-content/uploads/2016/02/devconf-Security-for-the-Cloud-with-SCAP.pdf)]
+
+* 11-NOV-2015: USENIX LISA 15, "Automated Security Compliance Evaluation of Your Infrastructure with SCAP" by [Martin Preisler](https://martin.preisler.me/) [[PDF](https://martin.preisler.me/wp-content/uploads/2015/11/USENIX-LISA15-Automated-Sec-Compliance-With-SCAP.pdf)]
+
 * 25-JUNE-2015: Red Hat Summit, "Security compliance made easy with OpenSCAP" by [Robin Price](https://people.redhat.com/rprice/) and [Shawn Wells](https://www.linkedin.com/in/shawndwells) [[LAB](https://people.redhat.com/rprice/summit2015/openscap.pdf)] [[PRESENTATION](https://people.redhat.com/rprice/summit2015/prs2015.pdf)]
 
 * 25-JUNE-2015: Red Hat Summit, "Security compliance automation with Red Hat Satellite" by [Matt Micene](http://blogs.dlt.com/author/matt-micene/) [[YouTube](https://www.youtube.com/watch?v=XI1QcQL4qQ8)]
@@ -40,7 +46,7 @@ Last, First M. "Article Title [as a link]." _Newspaper Title_ Date Month Year Pu
 
 * [Kenyon, Henry](http://www.informationweek.com/author-bio.asp?author_id=868). "[Agencies Widen Open-Source Use](http://www.informationweek.com/agencies-widen-open-source-use--/d/d-id/899851)" _Information Week_ 15 November 2013
 
-* [Preisler, Martin](http://martin.preisler.me). "[XCCDF Tailoring](http://martin.preisler.me/2013/11/xccdf-tailoring/)" 5 November 2013
+* [Preisler, Martin](https://martin.preisler.me). "[XCCDF Tailoring](https://martin.preisler.me/2013/11/xccdf-tailoring/)" 5 November 2013
 
 * [Kramer, Tim](https://www.openshift.com/author/tim-kramer). "[Red Hat's OpenShift and SCAP - PaaS Security At Its Best](https://blog.openshift.com/red-hats-openshift-and-scap-paas-security-at-its-best/)" _[OpenShift Dev Center](https://www.openshift.com/blogs)_ 25 September 2012
 
