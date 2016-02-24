@@ -26,6 +26,12 @@ information / guidance, where to start. The sessions have the form of a webinar 
       <td> <b> Not recorded </b> </td>
       <td> GitHub branch </td>
     </tr>
+    <tr>
+      <td> Monday, January the 11-th 2016 </td>
+      <td> To come </td>
+      <td> <b> Recordings to come </b> </td>
+      <td> GitHub branch </td>
+    </tr>
   </table>
 
 <h4><a name="future" /> Upcoming / future sessions:</h4>
@@ -39,10 +45,11 @@ information / guidance, where to start. The sessions have the form of a webinar 
       <th> Code examples: </th>
     </tr>
     <tr> 
-      <td> Monday, January the 11-th 2016 </td>
-      <td> 9:00am - 11:00am [ET](http://www.timeanddate.com/time/zones/est) </td>
+      <td> Monday, March the 14-th 2016 </td>
+      <td> 10:00am - 12:00pm [EDT](http://www.timeanddate.com/time/zones/edt) </td>
       <td> To come </td>
-      <td> <b> Recordings to come </b> </td>
+      <td> This instance of SSG workshop will <br/> <b> NOT be recorded. </b> <br/>
+           Be sure to attend and raise questions. </td>
       <td> To come </td>
     </tr>
   </table>
@@ -128,7 +135,7 @@ The plan is to <b>have the sessions recorded.</b> By subscribing to some of the 
 
 **Q:** _Which timezone are these webinars hold in?_
 
-**A:** [Eastern Standard Time](http://www.timeanddate.com/time/zones/est)
+**A:** [Eastern Standard Time](http://www.timeanddate.com/time/zones/est) / [Eastern Daylight Time](http://www.timeanddate.com/time/zones/edt)
 
 --
 
