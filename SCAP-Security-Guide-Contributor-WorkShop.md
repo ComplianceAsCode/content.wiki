@@ -25,13 +25,13 @@ information / guidance, where to start. The sessions have the form of a webinar 
       <td> [Download PDF](https://jlieskov.files.wordpress.com/2013/11/scap_security_guide_questions_answers_contributor_workshop_volume_1_november_2015.pdf) </td>
       <td> <b> Not recorded </b> </td>
       <td> <br/>
-           * [New ```service_sssd_enabled``` XCCDF rule](https://github.com/iankko/scap-security-guide/commit/405d319897077fe65e2ebe7913b9a5b9cea0b781) <br/>
+           [Step #1 - New XCCDF prose for <br/> ```service_sssd_enabled``` rule](https://github.com/iankko/scap-security-guide/commit/405d319897077fe65e2ebe7913b9a5b9cea0b781) <br/>
            <br/>
-           * [New ```service_sssd_enabled``` OVAL check](https://github.com/iankko/scap-security-guide/commit/29b2cb925cb1ca738ab276ad33c2c159e4cd154d) <br/>
+           [Step #2 - New OVAL check <br/> for ```service_sssd_enabled``` rule](https://github.com/iankko/scap-security-guide/commit/29b2cb925cb1ca738ab276ad33c2c159e4cd154d) <br/>
            <br/>
-           * [New ```service_sssd_enabled``` remediation script](https://github.com/iankko/scap-security-guide/commit/0aacb78aaf18b0f1ed7660220361543fc00bb639) <br/>
+           [Step #3 - New remediation script <br/> for ```service_sssd_enabled``` rule](https://github.com/iankko/scap-security-guide/commit/0aacb78aaf18b0f1ed7660220361543fc00bb639) <br/>
            <br/>
-           * [Example of adding new SSSD profile](https://github.com/iankko/scap-security-guide/commit/457a742fb8916fc18e1f221047310294c4e52b92) <br/> <br/>
+           [Step #4 - Create new ```SSSD``` profile <br/> for ```service_sssd_enabled``` rule](https://github.com/iankko/scap-security-guide/commit/457a742fb8916fc18e1f221047310294c4e52b92) <br/> <br/>
       </td>
     </tr>
     <tr>
