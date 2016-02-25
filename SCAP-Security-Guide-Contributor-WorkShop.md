@@ -107,7 +107,7 @@ We plan to record some of the sessions, you will be notified if the session you 
 
 **Q:** _How do I subscribe to receive the official event invitation?_
 
-**A:** Send an email with the subject [SSG_CWS Date_Of_The_Upcoming_Event: Subscribe] to the scap-security-guide mailing list. <b>Example:</b> [SSG_CWS 2016-01-11: Subscribe]
+**A:** Use this link to subscribe: http://goo.gl/forms/p2jPy1kccl
 
 --
 
