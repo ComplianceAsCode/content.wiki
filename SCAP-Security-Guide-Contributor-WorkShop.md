@@ -64,7 +64,7 @@ information / guidance, where to start. The sessions have the form of a webinar 
 
 <h4><a name="disclaimer" /> Disclaimer:</h4>
 
-The plan is to <b>have the sessions recorded.</b> By subscribing to some of the upcoming events you <b>accept this fact.</b> 
+We plan to record some of the sessions, you will be notified if the session you are attending is being recorded. Generally, we try to record every other session so there is one unrecorded session followed by one recorded session.
 
 <h4><a name="topics" /> Preview of topics covered:</h4>
  * Introductory Notes:
