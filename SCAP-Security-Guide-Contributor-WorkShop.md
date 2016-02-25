@@ -66,8 +66,15 @@ information / guidance, where to start. The sessions have the form of a webinar 
 
 We plan to record some of the sessions, you will be notified if the session you are attending is being recorded. Generally, we try to record every other session so there is one unrecorded session followed by one recorded session.
 
-<h4><a name="topics" /> Preview of topics covered:</h4>
- * Introductory Notes:
+<h4><a name="topics" /> Agenda for the upcoming session: </h4>
+
+  * ```Lecture covering SSG customization in Spacewalk / Satellite 5 (~30 min)```
+  * Space for feedback / questions (~15 min)
+  * ```Lecture covering SSG customization in Foreman / Satellite 6 (~30 min)```
+  * Space for feedback / questions (~15 min)
+  * ```Additional questions / open discussion in remaining time (~30 min)```
+
+<!-- * Introductory Notes:
   * Purpose of SCAP Security Guide project
   * SCAP protocol standards
  * Source code / Repository Notes:
@@ -87,7 +94,7 @@ We plan to record some of the sessions, you will be notified if the session you 
  * Selected use cases:
    * How to contribute new rule from scratch
    * How to contribute new rule from ```templates```
-   * How to port existing rules, profiles, benchmarks across different products
+   * How to port existing rules, profiles, benchmarks across different products -->
    
  <b>In the case you did not find the desired topics in the above list, propose it for inclusion. </b>
 
