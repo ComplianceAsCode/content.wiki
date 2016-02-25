@@ -162,6 +162,6 @@ We plan to record some of the sessions, you will be notified if the session you 
 
 **Q:** _How do I provide feedback, comments, suggestions?_
 
-**A:** Send an email to scap-security-guide mailing list preferably specifying ```[SSG_CWS]``` field in the <b>Subject:</b>
+**A:** Comments, feedback, suggestions for improvements in the future sessions are welcome to be entered directly in the form shared at the end of each previous workshop. Or via email sent to scap-security-guide mailing list preferably specifying ```[SSG_CWS]``` field in the <b>Subject:</b> field.
 
 --
