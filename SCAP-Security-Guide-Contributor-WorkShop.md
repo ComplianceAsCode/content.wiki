@@ -16,6 +16,26 @@
 The SCAP Security Guide (SSG) Contributor WorkShop is a term for regular sessions, hold by SSG upstream. The point of these sessions is to help people willing to contribute to the SCAP Security Guide project by providing additional 
 information / guidance, where to start. The sessions have the form of a webinar (accessible online, sometimes recorded - we will tell you in advance, presented slides available offline for following self-study). The sessions tend to be interactive (practice the covered topics interactively). It is primarily designed for SCAP content developers (searching for the internal details & build blocks SCAP Security Guide content is created from). But audience from wider community is welcome too.
 
+<h4><a name="future" /> Upcoming / future sessions:</h4>
+
+  <table align="right">
+    <tr> 
+      <th> Date: </th>
+      <th> Time: </th>
+      <th> Presentation </th>
+      <th> Recordings </th>
+      <th> Code examples: </th>
+    </tr>
+    <tr> 
+      <td> Monday, March the 14-th 2016 </td>
+      <td> 10:00am - 12:00pm [EDT](http://www.timeanddate.com/time/zones/edt) </td>
+      <td> To come </td>
+      <td> This instance of SSG workshop will <br/> <b> NOT be recorded. </b> <br/>
+           Be sure to attend and raise questions. </td>
+      <td> To come </td>
+    </tr>
+  </table>
+
 <h4><a name="past" /> Past sessions:</h4>
 
   <table>
@@ -39,26 +59,6 @@ information / guidance, where to start. The sessions have the form of a webinar 
       <td> [Download PDF](https://jlieskov.files.wordpress.com/2013/11/scap_security_guide_questions_answers_contributor_workshop_volume_2_january_2016.pdf) </td>
       <td> <b> Recordings to come </b> </td>
       <td> GitHub branch </td>
-    </tr>
-  </table>
-
-<h4><a name="future" /> Upcoming / future sessions:</h4>
-
-  <table align="right">
-    <tr> 
-      <th> Date: </th>
-      <th> Time: </th>
-      <th> Presentation </th>
-      <th> Recordings </th>
-      <th> Code examples: </th>
-    </tr>
-    <tr> 
-      <td> Monday, March the 14-th 2016 </td>
-      <td> 10:00am - 12:00pm [EDT](http://www.timeanddate.com/time/zones/edt) </td>
-      <td> To come </td>
-      <td> This instance of SSG workshop will <br/> <b> NOT be recorded. </b> <br/>
-           Be sure to attend and raise questions. </td>
-      <td> To come </td>
     </tr>
   </table>
 
