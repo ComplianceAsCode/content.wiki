@@ -36,6 +36,14 @@ information / guidance, where to start. The sessions have the form of a webinar 
     </tr>
   </table>
 
+<h4><a name="topics" /> Agenda for the upcoming session: </h4>
+
+  * ```Lecture covering SSG customization in Spacewalk / Satellite 5 (~30 min)```
+  * Space for feedback / questions (~15 min)
+  * ```Lecture covering SSG customization in Foreman / Satellite 6 (~30 min)```
+  * Space for feedback / questions (~15 min)
+  * ```Additional questions / open discussion in remaining time (~30 min)```
+
 <h4><a name="past" /> Past sessions:</h4>
 
   <table>
@@ -65,14 +73,6 @@ information / guidance, where to start. The sessions have the form of a webinar 
 <h4><a name="disclaimer" /> Disclaimer:</h4>
 
 We plan to record some of the sessions, you will be notified if the session you are attending is being recorded. Generally, we try to record every other session so there is one unrecorded session followed by one recorded session.
-
-<h4><a name="topics" /> Agenda for the upcoming session: </h4>
-
-  * ```Lecture covering SSG customization in Spacewalk / Satellite 5 (~30 min)```
-  * Space for feedback / questions (~15 min)
-  * ```Lecture covering SSG customization in Foreman / Satellite 6 (~30 min)```
-  * Space for feedback / questions (~15 min)
-  * ```Additional questions / open discussion in remaining time (~30 min)```
 
 <!-- * Introductory Notes:
   * Purpose of SCAP Security Guide project
