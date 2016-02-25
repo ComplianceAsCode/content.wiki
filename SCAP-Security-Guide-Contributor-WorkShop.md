@@ -5,10 +5,10 @@
 ### <b>SCAP Security Guide Contributor WorkShop</b>
 <h5>Table Of Content: </h5>
  01.  [About](#about)                                             
- 02.  [Past sessions](#past)
- 03.  [Upcoming / future sessions](#future)
- 04.  [Disclaimer](#disclaimer)
- 05.  [Topics covered](#topics)
+ 02.  [Upcoming / future sessions](#future)
+ 03.  [Topics covered](#topics)
+ 04.  [Past sessions](#past)
+ 05.  [Disclaimer](#disclaimer)
  06.  [Frequently Asked Questions](#faq)
 
 <h4><a name="about" /> About:</h4>
