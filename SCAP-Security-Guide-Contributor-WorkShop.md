@@ -25,6 +25,7 @@ information / guidance, where to start. The sessions have the form of a webinar 
       <th> Presentation </th>
       <th> Recordings </th>
       <th> Code examples: </th>
+      <th> Subscribe</th>
     </tr>
     <tr> 
       <td> Monday, March the 14-th 2016 </td>
@@ -33,6 +34,7 @@ information / guidance, where to start. The sessions have the form of a webinar 
       <td> This instance of SSG workshop will <br/> <b> NOT be recorded. </b> <br/>
            Be sure to attend and raise questions. </td>
       <td> To come </td>
+      <td>http://goo.gl/forms/p2jPy1kccl</td>
     </tr>
   </table>
 
