@@ -16,7 +16,7 @@ RHEL 7 cannot support these requirement without assistance from an external appl
 
 ## RHEL Meets this Requirement
 The following requirements cannot be configured to be out of compliance. These should be "permanent not a finding"
-* CCI-000015: support for automated account management
+* CCI-000015: support for automated account management (SRG-OS-000001-GPOS-00001)
 * CCI-000018: audit account creation
 * CCI-000056: session lock until reauthentication
 * CCI-000067: audit records events whether local or remotely issued
