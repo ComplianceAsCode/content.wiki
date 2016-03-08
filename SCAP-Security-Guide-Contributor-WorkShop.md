@@ -24,7 +24,7 @@ information / guidance, where to start. The sessions have the form of a webinar 
       <th> Time: </th>
       <th> Presentation </th>
       <th> Recordings </th>
-      <th> Subscribe</th>
+      <th> Register </th>
     </tr>
     <tr> 
       <td> Monday, March the 14-th 2016 </td>
