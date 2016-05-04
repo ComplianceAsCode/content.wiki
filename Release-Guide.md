@@ -7,8 +7,9 @@
 7. Check whether `make zip` builds a zip file successfuly
 8. tag the release - `git tag 0.1.xy`
 9. `git push --tags`
-10. Run `make zip`
-11. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone
-12. Edit the github release tag, add release notes, upload zips from `make zip` - there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10, we consider OVAL 5.11 the default but a lot of users *need* SDS with SCAP 1.2 / OVAL 5.10
-13. Announce on scap-security-guide and open-scap mailing lists, announce on twitter
-14. Fedora updates
+10. Close the GitHub milestone for the version you just tagged, click "close"
+11. Run `make zip`
+12. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone
+13. Edit the github release tag, add release notes, upload zips from `make zip` - there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10, we consider OVAL 5.11 the default but a lot of users *need* SDS with SCAP 1.2 / OVAL 5.10
+14. Announce on scap-security-guide and open-scap mailing lists, announce on twitter
+15. Fedora updates
