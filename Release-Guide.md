@@ -11,8 +11,9 @@
  10. Close the GitHub milestone for the version you just tagged, click "Close"
  11. Run `make zip`
  12. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone (preferred way is to copy the template from previous release, fill it with new data [list of bug fixes / features], but keep the form of the release notes)
- 13. Edit the github release tag, add release notes, upload zips from `make zip` - there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10. The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, while the OVAL-5.10 ZIP name will have the form ```scap-security-guide-0.1.xy-oval-5.10.zip```. We consider OVAL 5.11 the default but <b>a lot of users still need SDS with SCAP 1.2 / OVAL 5.10</b>
- 14. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
- 15. Submit Fedora updates
- 16. Build for static.open-scap.org and upload, see https://jenkins.open-scap.org/job/static_openscap_docs/
+ 13. If some of the changes within the release <b>introduced a new profile</b> for some of the SCAP Security Guide products, <b>add a mention about this new profile also into</b> [Choosing Policy page](https://www.open-scap.org/security-policies/choosing-policy/) (section ```Security policies available in the SCAP Security Guide```) of the [OpenSCAP portal](https://www.open-scap.org/),
+ 14. Edit the github release tag, add release notes, upload zips from `make zip` - there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10. The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, while the OVAL-5.10 ZIP name will have the form ```scap-security-guide-0.1.xy-oval-5.10.zip```. We consider OVAL 5.11 the default but <b>a lot of users still need SDS with SCAP 1.2 / OVAL 5.10</b>
+ 15. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
+ 16. Submit Fedora updates
+ 17. Build for static.open-scap.org and upload, see https://jenkins.open-scap.org/job/static_openscap_docs/
 </br>
