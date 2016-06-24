@@ -4,7 +4,7 @@ Today (Fri 24-JUNE-2016) we publicly released the RHEL7 baseline for the FBI Cri
 
 Not familiar with FBI CJIS? Think of it this way: The U.S. Military follows the DoD STIG. The justice community follows the FBI CJIS baseline.
 
-As a community, OpenSCAP/SCAP Security Guide has developed baselines for DoD STIG, CIA's C2S, FISMA Moderate, Certified Cloud Providers, and now FBI CJIS. Credit for this baseline goes to Robin Price, who spent over a month developing this. There are some 50 government agencies that fall under CJIS guidance [0], making Robin's contribution incredibly impactful!
+As a community, OpenSCAP/SCAP Security Guide has developed baselines for DoD STIG, CIA's C2S, FISMA Moderate, Certified Cloud Providers, and now FBI CJIS. Credit for this baseline goes to Robin Price, who spent over a month developing this. There are some [50 government agencies that fall under CJIS guidance](https://www.justice.gov/agencies), making Robin's contribution incredibly impactful!
 
 - How do I test the draft RHEL7 CJIS baseline?
 
