@@ -7,6 +7,8 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * Red Hat Satellite 6.1 Feature Overview: OpenSCAP [[YouTube](https://www.youtube.com/watch?v=p4uNlzYld-Y)]
 
 ### Conference Presentations
+* 28-JUNE-2016: Red Hat Summit, "Practical OpenSCAP: Security, standard compliance, and reporting" by [Robin Price](https://people.redhat.com/rprice/) and [Martin Preisler](https://www.linkedin.com/in/mpreisler) [[LAB](https://people.redhat.com/rprice/summit/summit2016)]
+
 * 17-FEB-2016: Red Hat Secure Foundations 2016, "Security Compliance with OpenSCAP" by [Martin Preisler](https://martin.preisler.me/) [[PDF](https://martin.preisler.me/wp-content/uploads/2016/02/RedHat-Secure-Foundations-part2-Security-Compliance-with-OpenSCAP.pdf)]
 
 * 07-FEB-2016: DevConf 2016, "Security for the Cloud with SCAP" by [Martin Preisler](https://martin.preisler.me/) and [Jan Lieskovsky](https://github.com/iankko) [[PDF](https://martin.preisler.me/wp-content/uploads/2016/02/devconf-Security-for-the-Cloud-with-SCAP.pdf)]
