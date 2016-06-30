@@ -13,7 +13,7 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 
 * 11-NOV-2015: USENIX LISA 15, "Automated Security Compliance Evaluation of Your Infrastructure with SCAP" by [Martin Preisler](https://martin.preisler.me/) [[PDF](https://martin.preisler.me/wp-content/uploads/2015/11/USENIX-LISA15-Automated-Sec-Compliance-With-SCAP.pdf)]
 
-* 25-JUNE-2015: Red Hat Summit, "Security compliance made easy with OpenSCAP" by [Robin Price](https://people.redhat.com/rprice/) and [Shawn Wells](https://www.linkedin.com/in/shawndwells) [[LAB](https://people.redhat.com/rprice/summit2015/openscap.pdf)] [[PRESENTATION](https://people.redhat.com/rprice/summit2015/prs2015.pdf)]
+* 25-JUNE-2015: Red Hat Summit, "Security compliance made easy with OpenSCAP" by [Robin Price](https://people.redhat.com/rprice/) and [Shawn Wells](https://www.linkedin.com/in/shawndwells) [[LAB](https://people.redhat.com/rprice/summit/summit2015/openscap.pdf)] [[PRESENTATION](https://people.redhat.com/rprice/summit/summit2015/prs2015.pdf)]
 
 * 25-JUNE-2015: Red Hat Summit, "Security compliance automation with Red Hat Satellite" by [Matt Micene](http://blogs.dlt.com/author/matt-micene/) [[YouTube](https://www.youtube.com/watch?v=XI1QcQL4qQ8)]
 
