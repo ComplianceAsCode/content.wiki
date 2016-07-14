@@ -35,12 +35,14 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 
 * 12-JUN-2013: Red Hat Summit, "Compliance Made Easy" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2013-06-12-Compliance-made-Easy-at-Summit.pdf)]
 
-* 16-OCT-2012: Mil-OSS, "SCAP Security Guide Overview" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/2012/07/2012-10-16-Mil-OSS-SCAP-Security-Guide.pdf)]
+* 16-OCT-2012: Mil-OSS, "SCAP Security Guide Overview" by [Shawn Wells](http://blog-shawndwells.rhcloud.com/) [[PDF](http://blog-shawndwells.rhcloud.com/wp-content/uploads/]012/07/2012-10-16-Mil-OSS-SCAP-Security-Guide.pdf)]
 
 ### Interesting Press/Blogs/Articles
 To keep things tidy, lets try MLA(ish) format:
 
 Last, First M. "Article Title [as a link]." _Newspaper Title_ Date Month Year Published: Page(s). Website Title. 
+
+* [Atkisson, Brian](https://www.linkedin.com/in/brianatkisson). "[DevNation Blog: End-to-end OpenSCAP for automated compliance](http://developers.redhat.com/blog/2016/06/30/devnation-blog-end-to-end-openscap-for-automated-compliance/amp/)" _[Red Hat Developer Blog](https://developers.redhat.com/blog)_ 30 June 2016
 
 * [Egts, Dave](https://twitter.com/davidegts). "[Why Agencies Must Take A 'Security First' Approach in 2016](http://www.nextgov.com/technology-news/tech-insider/2016/01/why-agencies-must-take-security-first-approach-2016/125408/)" _[NextGov](http://www.nextgov.com/)_ 26 Jan 2016
 
