@@ -3,6 +3,8 @@
  2. ```git pull``` Make sure you have a clean working directory
  3. Check the ```VERSION``` file, make sure it has the version you are about to release
  4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that ```make jenkins```, ```make rpm``` targets work for both OVAL-5.10 and OVAL-5.11 versions!)
+  * check https://jenkins.open-scap.org/job/scap-security-guide/
+  * check https://jenkins.open-scap.org/job/scap-security-guide-nist-testsuite/
  5. Build the content using `make`
  6. Test all the datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```dist/guide``` and verify it looks safe
  7. Check whether `make zip` builds a zip file successfully (<b>for both openscap-1.0.x and openscap-1.2.x versions</b>)
