@@ -71,7 +71,7 @@ The following requirements cannot be configured to be out of compliance. These s
 * CCI-001404: audit account disabling
 * CCI-001405: audit account removal
 * CCI-001487: audit info includes identity info
-* CCI-001486: crypto checksum on audit tools
+* CCI-001496: crypto checksum on audit tools
 * CCI-001683: notify sysadmin on account creation
 * CCI-001684: notify sysadmin on account modification
 * CCI-001685: notify sysadmin on account disable
