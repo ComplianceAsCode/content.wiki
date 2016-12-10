@@ -7,12 +7,12 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * Red Hat Satellite 6.1 Feature Overview: OpenSCAP [[YouTube](https://www.youtube.com/watch?v=p4uNlzYld-Y)]
 
 ### Conference Presentations
-* 9-DEC-2016: USENIX LISA 2016 Boston, "Security Compliance for Containers and VMs with OpenSCAP" by [Martin Preisler](https://www.linkedin.com/in/mpreisler)
+* 9-DEC-2016: USENIX LISA 16, "Security Compliance for Containers and VMs with OpenSCAP" by [Martin Preisler](https://martin.preisler.me/)
 [[PDF](https://martin.preisler.me/wp-content/uploads/2016/12/USENIX-LISA-2016-Security-Compliance-for-Containers-and-VMs-with-OpenSCAP.pdf)]
 
 * 1-OCT-2016: openSUSE Asia Summit Indonesia, "OpenSCAP and related contents for openSUSE" by [Kazuki Omo](https://jp.linkedin.com/in/kazuki-omo-3b30166) [[SlideShare](http://www.slideshare.net/KazukiOmo/scap-for-opensuse)]
 
-* 28-JUNE-2016: Red Hat Summit, "Practical OpenSCAP: Security, standard compliance, and reporting" by [Robin Price](https://people.redhat.com/rprice/) and [Martin Preisler](https://www.linkedin.com/in/mpreisler) [[LAB](https://people.redhat.com/rprice/summit/summit2016)]
+* 28-JUNE-2016: Red Hat Summit, "Practical OpenSCAP: Security, standard compliance, and reporting" by [Robin Price](https://people.redhat.com/rprice/) and [Martin Preisler](https://martin.preisler.me/) [[LAB](https://people.redhat.com/rprice/summit/summit2016)]
 
 * 17-FEB-2016: Red Hat Secure Foundations 2016, "Security Compliance with OpenSCAP" by [Martin Preisler](https://martin.preisler.me/) [[PDF](https://martin.preisler.me/wp-content/uploads/2016/02/RedHat-Secure-Foundations-part2-Security-Compliance-with-OpenSCAP.pdf)]
 
