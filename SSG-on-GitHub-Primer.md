@@ -60,6 +60,13 @@ Fast-forward
 1 file changed, 3 insertions(+), 2 deletions(-)
 ````
 
+# Testing the changes
+In SCAP Security Guide every pull request has to pass a set of tests. We use the [OpenSCAP Jenkins](https://jenkins.open-scap.org) instance for that purpose. Before submitting your changes for review you should run these tests yourself locally to catch issues. The target to validate all generate content is called `validate`.
+
+```
+cd build/
+make -j 4 validate
+```
 
 # Generating Pull Requests
 We're just cutting over to GitHub and there's sure to be kinks in the process. If the whole pull request process seems like utter nonsense, for now, continue to send your patches to the mailing list (along with comments on why the pull request process doesn't work for you).
