@@ -1,7 +1,8 @@
 <br/>
+
  1. Make sure the milestone for the version you are releasing has no open tickets. If tickets are open move them to the next milestone
  2. ```git pull``` Make sure you have a clean working directory
- 3. Check the ```VERSION``` file, make sure it has the version you are about to release
+ 3. Check the ```VERSION``` and ```CMakeLists.txt``` file, make sure it has the version you are about to release
  4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that ```make jenkins```, ```make rpm``` targets work for both OVAL-5.10 and OVAL-5.11 versions!)
   * check https://jenkins.open-scap.org/job/scap-security-guide/
   * check https://jenkins.open-scap.org/job/scap-security-guide-nist-testsuite/
