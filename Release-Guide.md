@@ -19,5 +19,6 @@
  14. Edit the github release tag, add release notes, upload source tarball from `make tarball`, upload zips from `make zipfile` - there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10. The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, while the OVAL-5.10 ZIP name will have the form ```scap-security-guide-0.1.xy-oval-5.10.zip```. We consider OVAL 5.11 the default but <b>a lot of users still need SDS with SCAP 1.2 / OVAL 5.10</b>
  15. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
  16. Submit Fedora updates
- 17. Build for static.open-scap.org and upload, see https://jenkins.open-scap.org/job/static_openscap_docs/
+ 17. Build in COPR: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
+ 18. Build for static.open-scap.org and upload, see https://jenkins.open-scap.org/job/static_openscap_docs/
 </br>
