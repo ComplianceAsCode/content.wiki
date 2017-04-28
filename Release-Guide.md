@@ -3,17 +3,17 @@
  1. Make sure the milestone for the version you are releasing has no open tickets. If tickets are open move them to the next milestone
  2. ```git pull``` Make sure you have a clean working directory
  3. Check the ```VERSION``` and ```CMakeLists.txt``` file, make sure it has the version you are about to release
- 4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that ```make jenkins```, ```make rpm``` targets work for both OVAL-5.10 and OVAL-5.11 versions!)
+ 4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that jenkins jobs are green, ```make package``` targets work for both OVAL-5.10 and OVAL-5.11 versions!)
   * check https://jenkins.open-scap.org/job/scap-security-guide/
   * check https://jenkins.open-scap.org/job/scap-security-guide-nist-testsuite/
- 4. Run `./shared/utils/generate-contributors.py` to refresh contributor lists
+ 4. Run `./shared/misc/generate-contributors.py` to refresh contributor lists
  5. Build the content using `make`
- 6. Test all the datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```dist/guide``` and verify it looks safe
- 7. Check whether `make zip` builds a zip file successfully (<b>for both openscap-1.0.x and openscap-1.2.x versions</b>)
+ 6. Test all the datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```build/guides``` and verify it looks safe
+ 7. Check whether `make zipfile` builds a zip file successfully (<b>for both openscap-1.0.x and openscap-1.2.x versions</b> and for both OVAL-5.10 and OVAL-5.11)
  8. Tag the release - `git tag -a 0.1.xy`
  9. `git push --tags` (this will create new release on GitHub)
  10. Close the GitHub milestone for the version you just tagged, click "Close"
- 11. Run `make tarball` and `make zipfile` 
+ 11. Run `make package_source` and `make zipfile` 
  12. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone (preferred way is to copy the template from previous release, fill it with new data [list of bug fixes / features], but keep the form of the release notes)
  13. If some of the changes within the release <b>introduced a new profile</b> for some of the SCAP Security Guide products, <b>add a mention about this new profile also into</b> [Choosing Policy page](https://www.open-scap.org/security-policies/choosing-policy/) (section ```Security policies available in the SCAP Security Guide```) of the [OpenSCAP portal](https://www.open-scap.org/),
  14. Edit the github release tag, add release notes, upload source tarball from `make tarball`, upload zips from `make zipfile` - there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10. The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, while the OVAL-5.10 ZIP name will have the form ```scap-security-guide-0.1.xy-oval-5.10.zip```. We consider OVAL 5.11 the default but <b>a lot of users still need SDS with SCAP 1.2 / OVAL 5.10</b>
