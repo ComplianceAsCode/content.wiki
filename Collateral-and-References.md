@@ -12,6 +12,8 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 
 * 1-OCT-2016: openSUSE Asia Summit Indonesia, "OpenSCAP and related contents for openSUSE" by [Kazuki Omo](https://jp.linkedin.com/in/kazuki-omo-3b30166) [[SlideShare](http://www.slideshare.net/KazukiOmo/scap-for-opensuse)]
 
+* 21-SEPT-2016: Red Hat Users Group, "OpenSCAP Scanning in Satellite 6 and CloudForms" by [Mark Skinner](https://www.linkedin.com/in/marc-skinner-ba42954a/) and (Mike Dahlgren)[https://www.linkedin.com/in/mikedahlgren/] [[PDF](http://people.redhat.com/mskinner/rhug/q3.2016/openscap-satellite-rhug2016.pdf)]
+
 * 28-JUNE-2016: Red Hat Summit, "Practical OpenSCAP: Security, standard compliance, and reporting" by [Robin Price](https://people.redhat.com/rprice/) and [Martin Preisler](https://martin.preisler.me/) [[LAB](https://people.redhat.com/rprice/summit/summit2016)]
 
 * 17-FEB-2016: Red Hat Secure Foundations 2016, "Security Compliance with OpenSCAP" by [Martin Preisler](https://martin.preisler.me/) [[PDF](https://martin.preisler.me/wp-content/uploads/2016/02/RedHat-Secure-Foundations-part2-Security-Compliance-with-OpenSCAP.pdf)]
