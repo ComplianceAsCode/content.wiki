@@ -20,5 +20,6 @@
  15. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
  16. Submit Fedora updates
  17. Build in COPR: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
- 18. Build for static.open-scap.org and upload, see https://jenkins.open-scap.org/job/static_openscap_docs/
+ 18. Trigger the build for static docs, see https://jenkins.open-scap.org/job/static_openscap_docs/
 </br>
+ 19. Upload the static docs to static.open-scap.org.
