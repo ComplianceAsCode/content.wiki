@@ -21,5 +21,5 @@
  16. Submit Fedora updates
  17. Build in COPR: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
  18. Trigger the build for static docs, see https://jenkins.open-scap.org/job/static_openscap_docs/
-</br>
  19. Upload the static docs to static.open-scap.org.
+ 20. Bump version in the git repo
