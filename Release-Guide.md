@@ -2,7 +2,7 @@
 
  1. Make sure the milestone for the version you are releasing has no open tickets. If tickets are open move them to the next milestone
  2. ```git pull``` Make sure you have a clean working directory
- 3. Check the ```VERSION``` and ```CMakeLists.txt``` file, make sure it has the version you are about to release
+ 3. Check the ```CMakeLists.txt``` file, make sure it has the version you are about to release - `SSG_VERSION_*`
  4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that jenkins jobs are green, ```make package``` targets work for both OVAL-5.10 and OVAL-5.11 versions!)
   * check https://jenkins.open-scap.org/job/scap-security-guide/
   * check https://jenkins.open-scap.org/job/scap-security-guide-nist-testsuite/
@@ -22,4 +22,4 @@
  17. Build in COPR: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
  18. Trigger the build for static docs, see https://jenkins.open-scap.org/job/static_openscap_docs/
  19. Upload the static docs to static.open-scap.org.
- 20. Bump version in the git repo
+ 20. Bump version in the git repo in `CMakeLists.txt`
