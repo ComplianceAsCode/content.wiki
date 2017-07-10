@@ -9,7 +9,7 @@
  4. Run `./shared/misc/generate-contributors.py` to refresh contributor lists
  5. Build the content using `make`
  6. Test all the datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```build/guides``` and verify it looks safe
- 7. Check whether `make zipfile` builds a zip file successfully (<b>for both openscap-1.0.x and openscap-1.2.x versions</b> and for both OVAL-5.10 and OVAL-5.11)
+ 7. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11)
  8. Tag the release - `git tag -a 0.1.xy`
  9. `git push --tags` (this will create new release on GitHub)
  10. Close the GitHub milestone for the version you just tagged, click "Close"
