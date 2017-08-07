@@ -41,10 +41,10 @@ If the OVAL definition requires some OVAL variable (e.g. if there's <external_va
 
 **Example (Linux)**
 ```bash
-./testcheck.py package_ntpdate_removed.xml
+./testoval.py package_ntpdate_removed.xml
 ```
 **Example with OVAL variable (Linux)**
 ```bash
 export var_password_pam_dcredit=3
-./testcheck.py accounts_password_pam_dcredit.xml
+./testoval.py accounts_password_pam_dcredit.xml
 ```
