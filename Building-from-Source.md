@@ -1,3 +1,7 @@
+See [BUILD.md](https://github.com/OpenSCAP/scap-security-guide/blob/master/BUILD.md) for current instructions on how to build SSG.
+
+**This page is no longer updated and is archived**
+
 1. On RHEL and Fedora, make sure the packages `openscap-utils` and `python-lxml` and their dependencies are installed. We require version `1.0.8` or later of `openscap-utils` (available in RHEL) as well as `git`. 
 
  `# yum -y install git openscap-utils python-lxml`
