@@ -1,16 +1,26 @@
 <br/>
 
- 1. Make sure the milestone for the version you are releasing has no open tickets. If tickets are open move them to the next milestone
+ 1.  Make sure the milestone for the version you are releasing has no open tickets. If tickets are open move them to the next milestone
  2. ```git pull``` Make sure you have a clean working directory
  3. Check the ```CMakeLists.txt``` file, make sure it has the version you are about to release - `SSG_VERSION_*`
- 4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that jenkins jobs are green, ```make package``` targets work for both OVAL-5.10 and OVAL-5.11 versions!)
+ 4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that jenkins jobs are green)
   * check https://jenkins.open-scap.org/job/scap-security-guide/
   * check https://jenkins.open-scap.org/job/scap-security-guide-nist-testsuite/
- 4. Run `./shared/misc/generate-contributors.py` to refresh contributor lists
- 5. Build the content using `make`
+
+ 5. Verify that ```make package``` target work for both OVAL-5.10 and OVAL-5.11 versions work
+
+```
+$ cmake -DSSG_OVAL_511_ENABLED:BOOL=OFF ../
+$ make package
+$ cmake ../
+$ make package
+```
+ 6. Build the content using `make`
  6. Test all the datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```build/guides``` and verify it looks safe
  7. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11)
- 8. Tag the release - `git tag -a 0.1.xy`
+ 6. Run `./shared/misc/generate-contributors.py` to refresh contributor lists and commit it
+ 8. Tag the release - `git tag -a v0.1.xy`
+ 8. Bump version in CMakelists.txt
  9. `git push --tags` (this will create new release on GitHub)
  10. Close the GitHub milestone for the version you just tagged, click "Close"
  11. Run `make package_source` and `make zipfile` 
