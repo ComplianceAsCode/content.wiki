@@ -20,7 +20,6 @@ $ make package
  7. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11)
  6. Run `./shared/misc/generate-contributors.py` to refresh contributor lists and commit it
  8. Tag the release - `git tag -a v0.1.xy`
- 8. Bump version in CMakelists.txt
  9. `git push --tags` (this will create new release on GitHub)
  10. Close the GitHub milestone for the version you just tagged, click "Close"
  11. Run `make package_source` and `make zipfile` 
