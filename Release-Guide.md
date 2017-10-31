@@ -34,6 +34,7 @@ $ make -j4 validate
  11. Trigger build of zipfiles in Jenkins
      * Download the zipfiles and rename them.  
 The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, while the OVAL-5.10 ZIP name will have the form ```scap-security-guide-0.1.xy-oval-5.10.zip```.
+ 12. Trigger the build for static docs, see https://jenkins.open-scap.org/job/static_openscap_docs/
  12. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone (preferred way is to copy the template from previous release, fill it with new data [list of bug fixes / features], but keep the form of the release notes)
  13. If some of the changes within the release <b>introduced a new profile</b> for some of the SCAP Security Guide products, <b>add a mention about this new profile also into</b> [Choosing Policy page](https://www.open-scap.org/security-policies/choosing-policy/) (section ```Security policies available in the SCAP Security Guide```) of the [OpenSCAP portal](https://www.open-scap.org/),
  14. Edit the github release [page](https://github.com/OpenSCAP/scap-security-guide/tags)
@@ -44,6 +45,5 @@ We consider OVAL 5.11 the default but <b>a lot of users still need SDS with SCAP
  15. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
  16. Submit Fedora updates, see [Package Update How To](https://fedoraproject.org/wiki/Package_update_HOWTO)
  17. Do build for COPR repository: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
- 18. Trigger the build for static docs, see https://jenkins.open-scap.org/job/static_openscap_docs/
  19. Upload the static docs to static.open-scap.org.
  20. Bump version in the git repo in `CMakeLists.txt`
