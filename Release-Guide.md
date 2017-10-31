@@ -36,7 +36,7 @@ $ make -j4 validate
 The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, while the OVAL-5.10 ZIP name will have the form ```scap-security-guide-0.1.xy-oval-5.10.zip```.
  12. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone (preferred way is to copy the template from previous release, fill it with new data [list of bug fixes / features], but keep the form of the release notes)
  13. If some of the changes within the release <b>introduced a new profile</b> for some of the SCAP Security Guide products, <b>add a mention about this new profile also into</b> [Choosing Policy page](https://www.open-scap.org/security-policies/choosing-policy/) (section ```Security policies available in the SCAP Security Guide```) of the [OpenSCAP portal](https://www.open-scap.org/),
- 14. Edit the github release [page](https://github.com/OpenSCAP/scap-security-guide/releases/latest)
+ 14. Edit the github release [page](https://github.com/OpenSCAP/scap-security-guide/tags)
      * Add the release notes
      * Upload source tarball from `make package_source`
      * Upload zipfiles, there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10.  
