@@ -45,5 +45,4 @@ We consider OVAL 5.11 the default but <b>a lot of users still need SDS with SCAP
  15. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
  16. Submit Fedora updates, see [Package Update How To](https://fedoraproject.org/wiki/Package_update_HOWTO)
  17. Do build for COPR repository: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
- 19. Upload the static docs to static.open-scap.org.
  20. Bump version in the git repo in `CMakeLists.txt`
