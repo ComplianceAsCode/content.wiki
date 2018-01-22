@@ -25,7 +25,7 @@ $ make -j4 validate
  8. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11). Also check jenkins jobs:
     * https://jenkins.open-scap.org/job/scap-security-guide-nightly-zip/
     * https://jenkins.open-scap.org/job/scap-security-guide-nightly-oval510-zip/
- 9. Check STIG ids: `cd build; ../shared/utils/profile-stats.py -b ./ssg-rhel7-xccdf.xml --missing-stig-ids` for rhel6 and rhel7, optionally for others
+ 9. Check STIG ids: `cd build; ../shared/utils/profile-stats.py -b ./ssg-rhel7-xccdf.xml --missing-stig-ids` for rhel6 and rhel7, optionally for others. Look for `** rules of 'XYZ' profile missing STIG IDs: ? of ? have them`. Make sure every rule missing a stig ID really doesn't have it.
  10. Run `./shared/misc/generate-contributors.py` to refresh contributor lists and commit it
  11. Tag the release - `git tag -a v0.1.xy`
  12. `git push --tags` (this will create new release on GitHub)
