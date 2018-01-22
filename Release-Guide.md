@@ -21,28 +21,28 @@ $ make -j4 validate
 $ cmake  -DSSG_OVAL_511_ENABLED:BOOL=OFF ../
 $ make -j4 validate
 ```
- 6. Test some datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```build/guides``` and verify it looks safe
- 7. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11). Also check jenkins jobs:
+ 7. Test some datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```build/guides``` and verify it looks safe
+ 8. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11). Also check jenkins jobs:
     * https://jenkins.open-scap.org/job/scap-security-guide-nightly-zip/
     * https://jenkins.open-scap.org/job/scap-security-guide-nightly-oval510-zip/
-
- 6. Run `./shared/misc/generate-contributors.py` to refresh contributor lists and commit it
- 8. Tag the release - `git tag -a v0.1.xy`
- 9. `git push --tags` (this will create new release on GitHub)
- 10. Close the GitHub milestone for the version you just tagged, click "Close"
- 11. Run `make package_source` to generate source tarball to upload
- 11. Trigger build of zipfiles in Jenkins
+ 9. Check STIG ids: `../shared/utils/profile-stats.py -b ./ssg-rhel7-xccdf.xml --missing-stig-ids` for rhel6 and rhel7, optionally for others
+ 10. Run `./shared/misc/generate-contributors.py` to refresh contributor lists and commit it
+ 11. Tag the release - `git tag -a v0.1.xy`
+ 12. `git push --tags` (this will create new release on GitHub)
+ 13. Close the GitHub milestone for the version you just tagged, click "Close"
+ 14. Run `make package_source` to generate source tarball to upload
+ 15. Trigger build of zipfiles in Jenkins
      * Download the zipfiles and rename them.  
 The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, while the OVAL-5.10 ZIP name will have the form ```scap-security-guide-0.1.xy-oval-5.10.zip```.
- 12. Trigger the build for static docs, see https://jenkins.open-scap.org/job/static_openscap_docs/
- 12. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone (preferred way is to copy the template from previous release, fill it with new data [list of bug fixes / features], but keep the form of the release notes)
- 13. If some of the changes within the release <b>introduced a new profile</b> for some of the SCAP Security Guide products, <b>add a mention about this new profile also into</b> [Choosing Policy page](https://www.open-scap.org/security-policies/choosing-policy/) (section ```Security policies available in the SCAP Security Guide```) of the [OpenSCAP portal](https://www.open-scap.org/),
- 14. Edit the github release [page](https://github.com/OpenSCAP/scap-security-guide/tags)
+ 16. Trigger the build for static docs, see https://jenkins.open-scap.org/job/static_openscap_docs/
+ 17. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone (preferred way is to copy the template from previous release, fill it with new data [list of bug fixes / features], but keep the form of the release notes)
+ 18. If some of the changes within the release <b>introduced a new profile</b> for some of the SCAP Security Guide products, <b>add a mention about this new profile also into</b> [Choosing Policy page](https://www.open-scap.org/security-policies/choosing-policy/) (section ```Security policies available in the SCAP Security Guide```) of the [OpenSCAP portal](https://www.open-scap.org/),
+ 19. Edit the github release [page](https://github.com/OpenSCAP/scap-security-guide/tags)
      * Add the release notes
      * Upload source tarball from `make package_source`
      * Upload zipfiles, there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10.  
 We consider OVAL 5.11 the default but <b>a lot of users still need SDS with SCAP 1.2 / OVAL 5.10</b>
- 15. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
- 16. Submit Fedora updates, see [Package Update How To](https://fedoraproject.org/wiki/Package_update_HOWTO)
- 17. Do build for COPR repository: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
- 20. Bump version in the git repo in `CMakeLists.txt`
+ 20. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
+ 21. Submit Fedora updates, see [Package Update How To](https://fedoraproject.org/wiki/Package_update_HOWTO)
+ 22. Do build for COPR repository: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
+ 23. Bump version in the git repo in `CMakeLists.txt`
