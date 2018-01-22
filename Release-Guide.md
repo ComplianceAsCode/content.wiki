@@ -16,7 +16,7 @@ $ make package_source
  6. Build and validate all content using `make validate`
 
 ```
-$ cmake../
+$ cmake ../
 $ make -j4 validate
 $ cmake  -DSSG_OVAL_511_ENABLED:BOOL=OFF ../
 $ make -j4 validate
