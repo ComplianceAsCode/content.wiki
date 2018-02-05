@@ -7,6 +7,7 @@ Public listing of presentations, whitepapers, and other collateral relating to S
 * Red Hat Satellite 6.1 Feature Overview: OpenSCAP [[YouTube](https://www.youtube.com/watch?v=p4uNlzYld-Y)]
 
 ### Conference Presentations
+* 26-JAN-2018: DevConf.cz 2018, "Compliance for containers using SCAP content" by Gabriel Alford and Watson Sato [[PDF](https://wsato.fedorapeople.org/slides/compliance_for_containers_using_scap_content.pdf)] [[YouTube](https://youtu.be/sRBXbklmWLI)] 
 * 9-DEC-2016: USENIX LISA 16, "Security Compliance for Containers and VMs with OpenSCAP" by [Martin Preisler](https://martin.preisler.me/)
 [[PDF](https://martin.preisler.me/wp-content/uploads/2016/12/USENIX-LISA-2016-Security-Compliance-for-Containers-and-VMs-with-OpenSCAP.pdf)]
 
