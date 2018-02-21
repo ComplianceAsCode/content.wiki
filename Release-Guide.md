@@ -42,7 +42,15 @@ The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, 
      * Upload source tarball from `make package_source`
      * Upload zipfiles, there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10.  
 We consider OVAL 5.11 the default but <b>a lot of users still need SDS with SCAP 1.2 / OVAL 5.10</b>
- 20. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
- 21. Submit Fedora updates, see [Package Update How To](https://fedoraproject.org/wiki/Package_update_HOWTO)
- 22. Do build for COPR repository: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
- 23. Bump version in the git repo in `CMakeLists.txt`
+ 20. Upload the Ansible roles to Ansible galaxy
+```
+$ cmake ../
+$ make -j4
+$ ../shared/misc/upload_ansible_roles_to_galaxy.py --build-roles-dir ./roles/
+```
+(if it says 404 it most likely means you haven't authenticated successfully)
+
+ 21. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
+ 22. Submit Fedora updates, see [Package Update How To](https://fedoraproject.org/wiki/Package_update_HOWTO)
+ 23. Do build for COPR repository: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
+ 24. Bump version in the git repo in `CMakeLists.txt`
