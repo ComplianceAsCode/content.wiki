@@ -13,13 +13,15 @@
 $ cmake ../
 $ make package_source
 ```
- 6. Build and validate all content using `make validate`
+ 6. Build and validate all content using `ctest`
 
 ```
 $ cmake ../
-$ make -j4 validate
+$ make -j4
+$ ctest -j4
 $ cmake  -DSSG_OVAL_511_ENABLED:BOOL=OFF ../
 $ make -j4 validate
+$ ctest -j4
 ```
  7. Test some datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```build/guides``` and verify it looks safe
  8. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11). Also check jenkins jobs:
