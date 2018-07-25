@@ -20,7 +20,7 @@ $ cmake ../
 $ make -j4
 $ ctest -j4
 $ cmake  -DSSG_OVAL_511_ENABLED:BOOL=OFF ../
-$ make -j4 validate
+$ make -j4
 $ ctest -j4
 ```
  7. Test some datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```build/guides``` and verify it looks safe
@@ -28,7 +28,7 @@ $ ctest -j4
     * https://jenkins.open-scap.org/job/scap-security-guide-nightly-zip/
     * https://jenkins.open-scap.org/job/scap-security-guide-nightly-oval510-zip/
  9. Check STIG ids: `cd build; PYTHONPATH=.. ../build-scripts/profile_stats.py -b ./ssg-rhel7-xccdf.xml --missing-stig-ids` for rhel6 and rhel7, optionally for others. Look for `** rules of 'XYZ' profile missing STIG IDs: ? of ? have them`. Make sure every rule missing a stig ID really doesn't have it.
- 10. Run `./shared/misc/generate-contributors.py` to refresh contributor lists and commit it
+ 10. Run `PYTHONPATH=. utils/generate_contributors.py` to refresh contributor lists and commit it
  11. Tag the release - `git tag -a v0.1.xy`
  12. `git push --tags` (this will create new release on GitHub)
  13. Close the GitHub milestone for the version you just tagged, click "Close"
