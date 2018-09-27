@@ -4,8 +4,8 @@
  2. ```git pull``` Make sure you have a clean working directory
  3. Check the ```CMakeLists.txt``` file, make sure it has the version you are about to release - `SSG_VERSION_*`
  4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that jenkins jobs are green)
-    * https://jenkins.open-scap.org/job/scap-security-guide/
-    * https://jenkins.open-scap.org/job/scap-security-guide-nist-testsuite/
+    * https://jenkins.complianceascode.io/job/scap-security-guide/
+    * https://jenkins.complianceascode.io/job/scap-security-guide-nist-testsuite/
 
  5. Verify that ```make package_source``` works
 
@@ -25,8 +25,8 @@ $ ctest -j4
 ```
  7. Test some datastreams on their target platforms. Test sanity (no validation issues) as well as functionality (evaluate + remediate). Load randomly chosen SSG guide from ```build/guides``` and verify it looks safe
  8. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11). Also check jenkins jobs:
-    * https://jenkins.open-scap.org/job/scap-security-guide-nightly-zip/
-    * https://jenkins.open-scap.org/job/scap-security-guide-nightly-oval510-zip/
+    * https://jenkins.complianceascode.io/job/scap-security-guide-nightly-zip/
+    * https://jenkins.complianceascode.io/job/scap-security-guide-nightly-oval510-zip/
  9. Check STIG ids: `cd build; PYTHONPATH=.. ../build-scripts/profile_stats.py -b ./ssg-rhel7-xccdf.xml --missing-stig-ids` for rhel6 and rhel7, optionally for others. Look for `** rules of 'XYZ' profile missing STIG IDs: ? of ? have them`. Make sure every rule missing a stig ID really doesn't have it.
  10. Run `PYTHONPATH=. utils/generate_contributors.py` to refresh contributor lists and commit it
  11. Tag the release - `git tag -a v0.1.xy`
@@ -39,7 +39,7 @@ The OVAL-5.11 ZIP name will have the form ```scap-security-guide-0.1.xy.zip```, 
  16. Trigger the build for static docs, see https://jenkins.open-scap.org/job/static_openscap_docs/
  17. Create release notes, recommended sources: `git log`, list of tickets targeted at the version milestone (preferred way is to copy the template from previous release, fill it with new data [list of bug fixes / features], but keep the form of the release notes)
  18. If some of the changes within the release <b>introduced a new profile</b> for some of the SCAP Security Guide products, <b>add a mention about this new profile also into</b> [Choosing Policy page](https://www.open-scap.org/security-policies/choosing-policy/) (section ```Security policies available in the SCAP Security Guide```) of the [OpenSCAP portal](https://www.open-scap.org/),
- 19. Edit the github release [page](https://github.com/OpenSCAP/scap-security-guide/tags)
+ 19. Edit the github release [page](https://github.com/ComplianceAsCode/content/tags)
      * Add the release notes
      * Upload source tarball from `make package_source`
      * Upload zipfiles, there will be 2 ZIP files, one for OVAL 5.11 and one for OVAL 5.10.  
