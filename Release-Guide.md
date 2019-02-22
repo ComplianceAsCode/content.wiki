@@ -54,6 +54,8 @@ $ PYTHONPATH=../ ../utils/upload_ansible_roles_to_galaxy.py --build-roles-dir ./
 
  21. Login into https://galaxy.ansible.com/, and import all Playbooks.
  21. Announce on [scap-security-guide](https://lists.fedorahosted.org/admin/lists/scap-security-guide.lists.fedorahosted.org/) and [open-scap](https://www.redhat.com/mailman/listinfo/open-scap-list) mailing lists. Announce on twitter via [@OpenSCAP](https://twitter.com/openscap)
- 22. Submit Fedora updates, see [Package Update How To](https://fedoraproject.org/wiki/Package_update_HOWTO)
+ 22. Submit Fedora updates, check:
+     * the [Package Maintenance Guide](https://fedoraproject.org/wiki/Package_maintenance_guide)
+     * and [Package Update How To](https://fedoraproject.org/wiki/Package_update_HOWTO)
  23. Do build for COPR repository: https://copr.fedorainfracloud.org/coprs/openscapmaint/openscap-latest/builds/
  24. Bump version in the git repo in `CMakeLists.txt`
