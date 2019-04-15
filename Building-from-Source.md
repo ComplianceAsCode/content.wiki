@@ -1,1 +1,1 @@
-See [BUILD.md](https://github.com/OpenSCAP/scap-security-guide/blob/master/BUILD.md) for current instructions on how to build SSG.
+See [Developer Guide](https://github.com/ComplianceAsCode/content/blob/master/docs/manual/developer_guide.adoc) for current instructions on how to build SSG.
