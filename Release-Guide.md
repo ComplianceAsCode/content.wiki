@@ -19,7 +19,7 @@ $ make package_source
 $ cmake ../
 $ make -j4
 $ ctest -j4
-$ cmake  -DSSG_OVAL_511_ENABLED:BOOL=OFF ../
+$ cmake -DSSG_TARGET_OVAL_MINOR_VERSION:STRING=10 ../
 $ make -j4
 $ ctest -j4
 ```
