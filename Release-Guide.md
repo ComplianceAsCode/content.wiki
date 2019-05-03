@@ -27,7 +27,7 @@ $ ctest -j4
  8. Check whether `make zipfile` builds a zip file successfully (for both OVAL-5.10 and OVAL-5.11). Also check jenkins jobs:
     * https://jenkins.complianceascode.io/job/scap-security-guide-nightly-zip/
     * https://jenkins.complianceascode.io/job/scap-security-guide-nightly-oval510-zip/
- 9. Check STIG ids: `cd build; PYTHONPATH=.. ../build-scripts/profile_stats.py -b ./ssg-rhel7-xccdf.xml --missing-stig-ids` for rhel6 and rhel7, optionally for others. Look for `** rules of 'XYZ' profile missing STIG IDs: ? of ? have them`. Make sure every rule missing a stig ID really doesn't have it.
+ 9. Check STIG ids: `cd build; PYTHONPATH=.. ../build-scripts/profile_tools.py stats -b ./ssg-rhel7-xccdf.xml --missing-stig-ids` for rhel6 and rhel7, optionally for others. Look for `** rules of 'XYZ' profile missing STIG IDs: ? of ? have them`. Make sure every rule missing a stig ID really doesn't have it.
  10. Run `PYTHONPATH=. utils/generate_contributors.py` to refresh contributor lists and commit it
  11. Tag the release - `git tag -a v0.1.xy`
  12. `git push --tags` (this will create new release on GitHub)
