@@ -1,21 +1,24 @@
 <br/>
 
- 1.  Make sure the milestone for the version you are releasing has no open tickets. If tickets are open move them to the next milestone
- 2. ```git pull``` Make sure you have a clean working directory
- 3. Check the ```CMakeLists.txt``` file, make sure it has the version you are about to release - `SSG_VERSION_*`
- 4. Verify that Jenkins builds and tests the version in git successfully (IOW verify that jenkins jobs are green)
-    * https://jenkins.complianceascode.io/job/scap-security-guide/
-    * https://jenkins.complianceascode.io/job/scap-security-guide-nist-testsuite/
+ 1.  Make sure the [milestone](https://github.com/ComplianceAsCode/content/milestones) for the version you are releasing has no open tickets. If tickets are open move them to the next milestone.
+ 2. Make sure you are in the master branch and have the latest version. Run `git checkout master` and then `git pull`. Make sure you have a clean working directory, run `git status` and check if everything is okay.
+ 3. Check the ```CMakeLists.txt``` file from project's root directory and make sure it has the version you are about to release. Check variables such as: `SSG_MAJOR_VERSION`, `SSG_MINOR_VERSION`, `SSG_PATCH_VERSION`. It is most likely that only the `SSG_PATCH_VERSION` needs to be changed for a new release.
+ 4. Verify that Jenkins builds and tests for the latest commit in git successfully finish. (I should be sufficient if jenkins jobs are "green")
+    * [Build](https://jenkins.complianceascode.io/job/scap-security-guide/)
+    * [SCAPVal 1.2](https://jenkins.complianceascode.io/job/scap-security-guide-scapval-scap-1.2/)
+    * [SCAPVal 1.3](https://jenkins.complianceascode.io/job/scap-security-guide-scapval-scap-1.3/)
 
- 5. Verify that ```make package_source``` works
+ 5. Verify that ```make package_source``` works, from project's root directory, run following commands:
 
 ```
+$ cd build/
 $ cmake ../
 $ make package_source
 ```
- 6. Build and validate all content using `ctest`
+ 6. Build and validate all content using `ctest`, from project's root directory, run following commands:
 
 ```
+$ cd build/
 $ cmake ../
 $ make -j4
 $ ctest -j4
