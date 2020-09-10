@@ -1,3 +1,7 @@
+# Warning - This guide is obsolete
+
+### Refer to https://github.com/ComplianceAsCode/content/tree/master/release_tools for how to make a release
+
 <br/>
 
  1.  Make sure the [milestone](https://github.com/ComplianceAsCode/content/milestones) for the version you are releasing has no open tickets. If tickets are open move them to the next milestone.
